@@ -1,0 +1,865 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý cá nhân — Thi đua Tháng</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80f1b88b573656a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174468',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E4F7',
+        'on-primary-container': '#0E2D47',
+        'secondary': '#516070',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E8EDF3',
+        'on-secondary-container': '#243240',
+        'tertiary': '#614002',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEEDB',
+        'on-tertiary-container': '#442C00',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D9F2E2',
+        'on-success-container': '#0E4222',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCEBC8',
+        'on-warning-container': '#593800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'background': '#F9F9FC',
+        'on-background': '#1A1C1E',
+        'surface': '#F9F9FC',
+        'surface-dim': '#E2E2E6',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F3F7',
+        'surface-container': '#EEEDF1',
+        'surface-container-high': '#E8E8EB',
+        'surface-container-highest': '#E2E2E6',
+        'on-surface': '#1A1C1E',
+        'surface-variant': '#E8EDF3',
+        'on-surface-variant': '#42474E',
+        'outline': '#72777F',
+        'outline-variant': '#D5DAE0',
+        'inverse-surface': '#2F3033',
+        'inverse-on-surface': '#F1F0F4',
+        'inverse-primary': '#A2CAF5',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+    <!-- Left Sidebar -->
+    <aside class="w-60 shrink-0 min-h-screen bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="h-16 px-lg flex items-center gap-md border-b border-outline-variant">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">Thi đua Tháng</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Hệ thống đánh giá</p>
+          </div>
+        </div>
+
+        <nav aria-label="Điều hướng chính" class="p-md flex flex-col gap-xs">
+          <a href="../dashboard/TongQuan.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Tổng quan</span>
+          </a>
+          <a href="../scoring/ChamDiemThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">Chấm điểm thi đua</span>
+          </a>
+          <a href="../subjects/DoiTuongThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Đối tượng thi đua</span>
+          </a>
+          <a href="../personnel/QuanLyCaNhan.html" aria-current="page" class="flex items-center gap-md px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+            <span data-design-text-token="label-lg">Quản lý cá nhân</span>
+          </a>
+          <a href="../ranking/BangXepHang.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">leaderboard</span>
+            <span data-design-text-token="label-lg">Bảng xếp hạng</span>
+          </a>
+          <a href="../classification/XepLoaiNhiemVu.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-lg">Xếp loại nhiệm vụ</span>
+          </a>
+          <a href="../history/LichSuChamDiem.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-lg">Lịch sử chấm điểm</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rule</span>
+            <span data-design-text-token="label-lg">Quản lý tiêu chí</span>
+          </a>
+          <a href="../users/QuanLyNguoiDung.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-lg">Quản lý người dùng</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html#cai-dat" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Cài đặt</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-md border-t border-outline-variant bg-surface-container-low">
+        <p class="font-label text-label-md text-on-surface-variant">Kỳ thi đua</p>
+        <p class="font-title text-title-md text-on-surface">Tháng 11 năm 2026</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-16 sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-xl flex items-center justify-between gap-lg">
+        <div class="flex items-center gap-md min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface truncate">Quản lý cá nhân</h1>
+          <span class="text-outline-variant">/</span>
+          <span class="font-body text-body-sm text-on-surface-variant truncate hidden md:inline">Quản lý đối tượng thi đua (cá nhân và tập thể) đủ điều kiện chấm điểm.</span>
+        </div>
+
+        <div class="flex items-center gap-md">
+          <button type="button" id="open-add-person" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-sm px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group_add</span>
+            <span data-design-text-token="label-lg">+ Thêm đối tượng</span>
+          </button>
+          <div class="flex items-center gap-sm pl-md border-l border-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md">TN</div>
+            <div class="hidden sm:block">
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface leading-tight">Trần Hoàng Nam</p>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Quản lý hệ thống</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-xl pb-24 flex flex-col gap-xl max-w-7xl w-full mx-auto">
+        <!-- KPI Cards -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Tổng đối tượng</span>
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">groups</span>
+            </div>
+            <p id="kpi-total-person" data-design-text-token="display-md" class="font-display text-display-md text-on-surface tabular-nums">12</p>
+            <p id="kpi-type-breakdown" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">8 cá nhân · 4 tập thể</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Đang hoạt động</span>
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">verified_user</span>
+            </div>
+            <p id="kpi-active-person" data-design-text-token="display-md" class="font-display text-display-md text-success tabular-nums">9</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sẵn sàng cho kỳ chấm điểm tới</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Mới tiếp nhận</span>
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">person_add</span>
+            </div>
+            <p id="kpi-new-person" data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">1</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tiếp nhận trong tháng 11/2026</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Đã chuyển / Lưu trữ</span>
+              <span class="material-symbols-outlined text-[20px] text-warning" aria-hidden="true">move_up</span>
+            </div>
+            <p id="kpi-transferred-person" data-design-text-token="display-md" class="font-display text-display-md text-warning tabular-nums">3</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bảo toàn lịch sử thi đua cũ</p>
+          </article>
+        </section>
+
+        <!-- Search & Filter Toolbar -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-lg flex flex-wrap items-end justify-between gap-md">
+          <div class="flex flex-wrap items-end gap-md flex-1">
+            <div class="w-full sm:w-60">
+              <label for="person-search" class="block font-label text-label-md text-on-surface-variant mb-xs">Tìm kiếm đối tượng</label>
+              <div class="relative">
+                <span class="material-symbols-outlined text-[18px] text-outline absolute left-3 top-1/2 -translate-y-1/2">search</span>
+                <input type="search" id="person-search" placeholder="Mã, tên đối tượng, chức vụ..." class="w-full pl-9 pr-3 py-sm rounded border-outline-variant bg-surface-container-low font-body text-body-sm text-on-surface focus:border-primary focus:ring-primary">
+              </div>
+            </div>
+            <div>
+              <label for="person-type-filter" class="block font-label text-label-md text-on-surface-variant mb-xs">Loại đối tượng</label>
+              <select id="person-type-filter" class="rounded border-outline-variant bg-surface-container-low font-body text-body-sm text-on-surface py-sm px-md focus:border-primary focus:ring-primary">
+                <option value="all">Tất cả loại</option>
+                <option value="Cá nhân">Cá nhân</option>
+                <option value="Tập thể">Tập thể</option>
+              </select>
+            </div>
+            <div>
+              <label for="person-group-filter" class="block font-label text-label-md text-on-surface-variant mb-xs">Đơn vị / Tổ chức</label>
+              <select id="person-group-filter" class="rounded border-outline-variant bg-surface-container-low font-body text-body-sm text-on-surface py-sm px-md focus:border-primary focus:ring-primary">
+                <option value="all">Tất cả đơn vị</option>
+                <option value="Ban Tham mưu">Ban Tham mưu</option>
+                <option value="Ban Chính trị">Ban Chính trị</option>
+                <option value="Ban Hậu cần - Kỹ thuật">Ban Hậu cần - Kỹ thuật</option>
+                <option value="Đại đội 10">Đại đội 10</option>
+                <option value="Tiểu đoàn 93">Tiểu đoàn 93</option>
+                <option value="Tiểu đoàn 123">Tiểu đoàn 123</option>
+              </select>
+            </div>
+            <div>
+              <label for="person-status-filter" class="block font-label text-label-md text-on-surface-variant mb-xs">Trạng thái</label>
+              <select id="person-status-filter" class="rounded border-outline-variant bg-surface-container-low font-body text-body-sm text-on-surface py-sm px-md focus:border-primary focus:ring-primary">
+                <option value="all">Tất cả (bao gồm lưu trữ)</option>
+                <option value="Đang hoạt động">Đang hoạt động</option>
+                <option value="Mới tiếp nhận">Mới tiếp nhận</option>
+                <option value="Đã chuyển công tác">Đã chuyển công tác</option>
+                <option value="Ngừng quản lý">Ngừng quản lý</option>
+              </select>
+            </div>
+          </div>
+          <p id="person-count-label" class="font-body text-body-sm text-on-surface-variant">Hiển thị 12 đối tượng</p>
+        </section>
+
+        <!-- Subjects Table -->
+        <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container-low border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase cursor-pointer whitespace-nowrap" id="sort-code-btn">Mã đối tượng ↕</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase cursor-pointer whitespace-nowrap" id="sort-name-btn">Tên đối tượng ↕</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase whitespace-nowrap">Loại đối tượng</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase whitespace-nowrap">Cấp bậc / Cấp tổ chức</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase whitespace-nowrap">Chức vụ</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase whitespace-nowrap">Tổ / Nhóm</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase whitespace-nowrap">Ngày tiếp nhận</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase whitespace-nowrap">Trạng thái</th>
+                  <th scope="col" class="px-md py-md font-label text-label-md text-on-surface-variant uppercase text-right whitespace-nowrap">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="personnel-tbody" class="divide-y divide-outline-variant"></tbody>
+            </table>
+          </div>
+
+          <div class="px-lg py-md bg-surface-container-low border-t border-outline-variant flex items-center justify-between">
+            <span id="person-page-info" class="font-body text-body-sm text-on-surface-variant">Trang 1 / 2</span>
+            <div class="flex items-center gap-xs">
+              <button type="button" id="person-prev" class="px-md py-xs rounded border border-outline-variant bg-surface-container-lowest font-label text-label-md text-on-surface hover:bg-surface-container disabled:bg-surface-container disabled:text-on-surface-variant disabled:cursor-not-allowed">Trước</button>
+              <button type="button" id="person-next" class="px-md py-xs rounded border border-outline-variant bg-surface-container-lowest font-label text-label-md text-on-surface hover:bg-surface-container disabled:bg-surface-container disabled:text-on-surface-variant disabled:cursor-not-allowed">Sau</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Add / Edit Subject Modal -->
+  <dialog id="person-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-lg bg-surface-container-lowest border border-outline-variant p-0 shadow-lg w-full max-w-2xl backdrop:bg-scrim/40">
+    <header class="flex items-start justify-between gap-md p-xl border-b border-outline-variant">
+      <div>
+        <h2 id="person-modal-title" class="font-title text-title-lg text-on-surface">Thêm đối tượng thi đua</h2>
+        <p id="person-modal-desc" class="font-body text-body-sm text-on-surface-variant">Nhập thông tin đối tượng cá nhân hoặc tập thể để đưa vào danh sách quản lý và chấm điểm các kỳ tới.</p>
+      </div>
+      <button type="button" id="close-person-modal" aria-label="Đóng" class="p-xs rounded text-on-surface-variant hover:bg-surface-container-low">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+    <form id="person-form" class="p-xl flex flex-col gap-md" novalidate>
+      <div id="person-form-error" class="hidden rounded bg-error-container p-sm font-body text-body-sm text-on-error-container"></div>
+      <div id="edit-diff-preview" class="hidden rounded bg-surface-container-low border border-outline-variant p-md font-body text-body-sm text-on-surface-variant"></div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-md">
+        <div>
+          <label for="f-type" class="block font-label text-label-md text-on-surface-variant mb-xs">Loại đối tượng <span class="text-error">*</span></label>
+          <select id="f-type" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+            <option value="Cá nhân">Cá nhân</option>
+            <option value="Tập thể">Tập thể</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-code" class="block font-label text-label-md text-on-surface-variant mb-xs">Mã đối tượng <span class="text-error">*</span></label>
+          <input type="text" id="f-code" placeholder="VD: NV-009" class="w-full rounded border-outline-variant bg-surface-container-low font-mono text-body-sm py-sm px-md focus:border-primary focus:ring-primary" required>
+        </div>
+        <div>
+          <label for="f-status" class="block font-label text-label-md text-on-surface-variant mb-xs">Trạng thái</label>
+          <select id="f-status" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+            <option value="Đang hoạt động" selected>Đang hoạt động</option>
+            <option value="Mới tiếp nhận">Mới tiếp nhận</option>
+            <option value="Đã chuyển công tác">Đã chuyển công tác</option>
+            <option value="Ngừng quản lý">Ngừng quản lý</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label for="f-name" class="block font-label text-label-md text-on-surface-variant mb-xs">Tên đối tượng <span class="text-error">*</span></label>
+        <input type="text" id="f-name" placeholder="VD: Đặng Quang Minh hoặc Tổ 03" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary" required>
+      </div>
+
+      <!-- Conditional: Individual Fields -->
+      <div id="individual-fields" class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+        <div>
+          <label for="f-rank" class="block font-label text-label-md text-on-surface-variant mb-xs">Cấp bậc <span class="text-error">*</span></label>
+          <select id="f-rank" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+            <option value="Cán bộ bậc 1">Cán bộ bậc 1</option>
+            <option value="Cán bộ bậc 2">Cán bộ bậc 2</option>
+            <option value="Chuyên viên">Chuyên viên</option>
+            <option value="Chuyên viên chính">Chuyên viên chính</option>
+            <option value="Tổ trưởng chuyên môn">Tổ trưởng chuyên môn</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-position" class="block font-label text-label-md text-on-surface-variant mb-xs">Chức vụ <span class="text-error">*</span></label>
+          <input type="text" id="f-position" placeholder="VD: Nhân viên nghiệp vụ" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+        </div>
+      </div>
+
+      <!-- Conditional: Collective Fields -->
+      <div id="collective-fields" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-md">
+        <div>
+          <label for="f-org-level" class="block font-label text-label-md text-on-surface-variant mb-xs">Cấp tổ chức <span class="text-error">*</span></label>
+          <select id="f-org-level" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+            <option value="Tổ / Nhóm">Tổ / Nhóm</option>
+            <option value="Cấp trung đội">Cấp trung đội tương đương</option>
+            <option value="Cấp đơn vị">Cấp đơn vị</option>
+            <option value="Cấp khối">Cấp khối cao hơn</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-collective-lead" class="block font-label text-label-md text-on-surface-variant mb-xs">Người phụ trách tập thể</label>
+          <input type="text" id="f-collective-lead" placeholder="VD: Nguyễn Minh An" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+        <div>
+          <label for="f-group" class="block font-label text-label-md text-on-surface-variant mb-xs">Đơn vị trực thuộc <span class="text-error">*</span></label>
+          <select id="f-group" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+            <option value="Ban Tham mưu">Ban Tham mưu</option>
+            <option value="Ban Chính trị">Ban Chính trị</option>
+            <option value="Ban Hậu cần - Kỹ thuật">Ban Hậu cần - Kỹ thuật</option>
+            <option value="Đại đội 10">Đại đội 10</option>
+            <option value="Tiểu đoàn 93">Tiểu đoàn 93</option>
+            <option value="Tiểu đoàn 123">Tiểu đoàn 123</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-joined" class="block font-label text-label-md text-on-surface-variant mb-xs">Ngày tiếp nhận <span class="text-error">*</span></label>
+          <input type="date" id="f-joined" value="2026-11-20" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary" required>
+        </div>
+      </div>
+
+      <div>
+        <label for="f-note" class="block font-label text-label-md text-on-surface-variant mb-xs">Ghi chú</label>
+        <input type="text" id="f-note" placeholder="Thông tin bổ sung về đối tượng thi đua..." class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+      </div>
+    </form>
+    <footer class="flex items-center justify-end gap-sm px-xl py-lg bg-surface-container-low border-t border-outline-variant">
+      <button type="button" id="cancel-person-modal" class="px-lg py-sm rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg">Hủy</button>
+      <button type="button" id="save-person-modal" class="px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container">Lưu đối tượng</button>
+    </footer>
+  </dialog>
+
+  <!-- Transfer Personnel Modal -->
+  <dialog id="transfer-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" class="rounded-lg bg-surface-container-lowest border border-outline-variant p-0 shadow-lg w-full max-w-md backdrop:bg-scrim/40">
+    <header class="p-xl pb-md border-b border-outline-variant">
+      <h2 class="font-title text-title-lg text-on-surface">Điều chuyển đơn vị / Chuyển công tác</h2>
+      <p class="font-body text-body-sm text-on-surface-variant mt-xs">Chuyển cá nhân sang đơn vị đang hoạt động khác hoặc chuyển ra ngoài hệ thống. Toàn bộ lịch sử điểm thi đua vẫn được giữ nguyên.</p>
+    </header>
+    <div class="p-xl flex flex-col gap-md">
+      <div class="bg-surface-container-low rounded p-md">
+        <p class="font-label text-label-md text-on-surface-variant">Cá nhân thực hiện</p>
+        <p id="tr-person-name" class="font-title text-title-md text-on-surface">Nguyễn Minh An</p>
+      </div>
+      <div>
+        <label for="tr-date" class="block font-label text-label-md text-on-surface-variant mb-xs">Ngày chuyển <span class="text-error">*</span></label>
+        <input type="date" id="tr-date" value="2026-11-30" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md">
+      </div>
+      <div>
+        <label for="tr-dest" class="block font-label text-label-md text-on-surface-variant mb-xs">Đơn vị tiếp nhận <span class="text-error">*</span></label>
+        <select id="tr-dest" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md"></select>
+      </div>
+      <div>
+        <label for="tr-reason" class="block font-label text-label-md text-on-surface-variant mb-xs">Lý do chuyển công tác <span class="text-error">*</span></label>
+        <textarea id="tr-reason" rows="2" placeholder="Nhập lý do điều chuyển..." class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md p-sm"></textarea>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-sm px-xl py-lg bg-surface-container-low border-t border-outline-variant">
+      <button type="button" id="tr-cancel" class="px-lg py-sm rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg">Hủy</button>
+      <button type="button" id="tr-confirm" class="px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container">Xác nhận chuyển công tác</button>
+    </footer>
+  </dialog>
+
+  <!-- Archive ("Ngừng quản lý") Modal -->
+  <dialog id="archive-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" class="rounded-lg bg-surface-container-lowest border border-outline-variant p-0 shadow-lg w-full max-w-md backdrop:bg-scrim/40">
+    <header class="p-xl pb-md">
+      <h2 class="font-title text-title-lg text-on-surface">Xác nhận ngừng quản lý?</h2>
+    </header>
+    <div class="px-xl pb-xl">
+      <p id="arch-body" class="font-body text-body-md text-on-surface-variant">Hồ sơ của cá nhân sẽ chuyển sang trạng thái &#34;Ngừng quản lý&#34; (lưu trữ mềm) và không hiển thị trong danh sách chấm điểm mới. Dữ liệu lịch sử vẫn được bảo toàn.</p>
+    </div>
+    <footer class="flex items-center justify-end gap-sm px-xl py-lg bg-surface-container-low border-t border-outline-variant">
+      <button type="button" id="arch-cancel" class="px-lg py-sm rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg">Hủy</button>
+      <button type="button" id="arch-confirm" class="px-lg py-sm rounded bg-error text-on-error font-label text-label-lg">Xác nhận ngừng quản lý</button>
+    </footer>
+  </dialog>
+
+  <div id="toast" role="status" class="hidden fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-lg py-md rounded-md shadow-lg font-body text-body-md flex items-center gap-sm">
+    <span class="material-symbols-outlined text-[18px] text-inverse-primary">check_circle</span>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script>
+    (function () {
+      const defaultOrgsFallback = [
+        { id: 'DV-001', name: 'Ban Tham mưu', level: 'Cấp 1', status: 'Đang hoạt động' },
+        { id: 'DV-002', name: 'Ban Chính trị', level: 'Cấp 1', status: 'Đang hoạt động' },
+        { id: 'DV-003', name: 'Ban Hậu cần - Kỹ thuật', level: 'Cấp 1', status: 'Đang hoạt động' },
+        { id: 'DV-004', name: 'Đại đội 10', level: 'Cấp 2', status: 'Đang hoạt động' },
+        { id: 'DV-005', name: 'Tiểu đoàn 93', level: 'Cấp 3', status: 'Đang hoạt động' },
+        { id: 'DV-006', name: 'Tiểu đoàn 123', level: 'Cấp 3', status: 'Đang hoạt động' }
+      ];
+
+      function loadActiveOrgs() {
+        try {
+          const raw = localStorage.getItem('td_orgs_v1');
+          if (raw) {
+            const parsed = JSON.parse(raw).filter((o) => o.status === 'Đang hoạt động');
+            if (parsed.length) return parsed;
+          }
+        } catch (e) {}
+        return defaultOrgsFallback;
+      }
+
+      function syncOrgDropdowns() {
+        const activeOrgs = loadActiveOrgs();
+        const filterSel = document.getElementById('person-group-filter');
+        const formSel = document.getElementById('f-group');
+        const curFilter = filterSel.value;
+        filterSel.innerHTML = `<option value="all">Tất cả đơn vị</option>` +
+          activeOrgs.map((o) => `<option value="${o.name}">${o.name} (${o.level})</option>`).join('');
+        if ([...filterSel.options].some((opt) => opt.value === curFilter)) filterSel.value = curFilter;
+
+        formSel.innerHTML = activeOrgs.map((o) => `<option value="${o.name}">${o.name} (${o.level})</option>`).join('');
+      }
+
+      const defaultSubjects = [
+        { id: 'NV-001', type: 'Cá nhân', name: 'Nguyễn Minh An', rank: 'Chuyên viên chính', orgLevel: '', position: 'Tổ trưởng', group: 'Ban Tham mưu', joined: '15/01/2024', status: 'Đang hoạt động', note: 'Phụ trách tổng hợp chỉ tiêu Ban Tham mưu', changes: ['15/01/2024: Tiếp nhận vào Ban Tham mưu'] },
+        { id: 'NV-002', type: 'Cá nhân', name: 'Trần Hoàng Nam', rank: 'Chuyên viên chính', orgLevel: '', position: 'Trưởng ban', group: 'Ban Chính trị', joined: '10/03/2023', status: 'Đang hoạt động', note: 'Phụ trách công tác thi đua Ban Chính trị', changes: ['10/03/2023: Tiếp nhận vào Ban Chính trị'] },
+        { id: 'NV-003', type: 'Cá nhân', name: 'Lê Quốc Bình', rank: 'Chuyên viên', orgLevel: '', position: 'Nhân viên nghiệp vụ', group: 'Đại đội 10', joined: '01/06/2025', status: 'Đang hoạt động', note: 'Có sáng kiến cải tiến báo cáo tháng 11', changes: ['01/06/2025: Tiếp nhận vào Đại đội 10'] },
+        { id: 'NV-004', type: 'Cá nhân', name: 'Phạm Thị Lan', rank: 'Chuyên viên', orgLevel: '', position: 'Cán bộ hậu cần', group: 'Ban Hậu cần - Kỹ thuật', joined: '20/09/2024', status: 'Đang hoạt động', note: '', changes: ['20/09/2024: Tiếp nhận vào Ban Hậu cần - Kỹ thuật'] },
+        { id: 'NV-005', type: 'Cá nhân', name: 'Vũ Đức Thắng', rank: 'Cán bộ bậc 2', orgLevel: '', position: 'Trung đội trưởng', group: 'Tiểu đoàn 93', joined: '12/11/2026', status: 'Mới tiếp nhận', note: 'Nhân sự mới nhận bàn giao công việc tháng 11', changes: ['12/11/2026: Tiếp nhận mới vào Tiểu đoàn 93'] },
+        { id: 'NV-006', type: 'Cá nhân', name: 'Đặng Quang Minh', rank: 'Chuyên viên', orgLevel: '', position: 'Đại đội trưởng', group: 'Tiểu đoàn 123', joined: '05/04/2023', status: 'Đang hoạt động', note: 'Phụ trách điều hành Tiểu đoàn 123', changes: ['05/04/2023: Tiếp nhận vào Tiểu đoàn 123'] },
+        { id: 'NV-007', type: 'Cá nhân', name: 'Bùi Thanh Tùng', rank: 'Cán bộ bậc 1', orgLevel: '', position: 'Nhân viên hỗ trợ', group: 'Đại đội 10', joined: '14/02/2025', status: 'Đã chuyển công tác', note: 'Điều động nội bộ theo kế hoạch quý IV', changes: ['15/10/2026: Chuyển công tác sang đơn vị ngoài'] },
+        { id: 'NV-008', type: 'Cá nhân', name: 'Đỗ Ngọc Mai', rank: 'Chuyên viên', orgLevel: '', position: 'Nhân viên hành chính', group: 'Ban Chính trị', joined: '08/08/2024', status: 'Ngừng quản lý', note: 'Nghỉ dài hạn theo chế độ', changes: ['01/10/2026: Chuyển trạng thái Ngừng quản lý'] },
+        { id: 'TT-001', type: 'Tập thể', name: 'Ban Tham mưu', rank: '', orgLevel: 'Cấp 1', position: '—', group: 'Ban Tham mưu', joined: '01/01/2020', status: 'Đang hoạt động', note: 'Cơ quan tham mưu tổng hợp', changes: ['01/01/2020: Thành lập Ban Tham mưu'] },
+        { id: 'TT-002', type: 'Tập thể', name: 'Đại đội 10', rank: '', orgLevel: 'Cấp 2', position: '—', group: 'Đại đội 10', joined: '15/03/2021', status: 'Đang hoạt động', note: 'Đơn vị trực thuộc Ban Tham mưu', changes: ['15/03/2021: Thành lập Đại đội 10'] },
+        { id: 'TT-003', type: 'Tập thể', name: 'Tiểu đoàn 93', rank: '', orgLevel: 'Cấp 3', position: '—', group: 'Tiểu đoàn 93', joined: '01/06/2019', status: 'Đang hoạt động', note: 'Đơn vị độc lập cấp 3', changes: ['01/06/2019: Đưa vào danh sách thi đua'] },
+        { id: 'TT-004', type: 'Tập thể', name: 'Tiểu đoàn 123', rank: '', orgLevel: 'Cấp 3', position: '—', group: 'Tiểu đoàn 123', joined: '01/06/2019', status: 'Đang hoạt động', note: 'Đơn vị độc lập cấp 3', changes: ['01/06/2019: Đưa vào danh sách thi đua'] }
+      ];
+
+      function loadSubjects() {
+        try {
+          const raw = localStorage.getItem('td_subjects_v3');
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return defaultSubjects;
+      }
+
+      function saveSubjects(list) {
+        try {
+          localStorage.setItem('td_subjects_v3', JSON.stringify(list));
+          localStorage.setItem('td_subjects_v2', JSON.stringify(list));
+          localStorage.setItem('td_personnel', JSON.stringify(list.filter((s) => s.type === 'Cá nhân')));
+        } catch (e) {}
+      }
+
+      syncOrgDropdowns();
+      let subjects = loadSubjects();
+      saveSubjects(subjects);
+
+      let sortField = 'id';
+      let sortAsc = true;
+      let page = 1;
+      const pageSize = 8;
+      let editingId = null;
+      let targetActionId = null;
+
+      const personModal = document.getElementById('person-modal');
+      const transferModal = document.getElementById('transfer-modal');
+      const archiveModal = document.getElementById('archive-modal');
+      const fType = document.getElementById('f-type');
+      const indivFields = document.getElementById('individual-fields');
+      const collFields = document.getElementById('collective-fields');
+
+      function syncConditionalFields() {
+        const isIndiv = fType.value === 'Cá nhân';
+        indivFields.classList.toggle('hidden', !isIndiv);
+        collFields.classList.toggle('hidden', isIndiv);
+        if (!editingId) {
+          const prefix = isIndiv ? 'NV' : 'TT';
+          const count = subjects.filter((s) => s.type === fType.value).length + 1;
+          document.getElementById('f-code').value = `${prefix}-${String(count).padStart(3, '0')}`;
+        }
+      }
+
+      fType.addEventListener('change', syncConditionalFields);
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        t.classList.remove('hidden');
+        setTimeout(() => t.classList.add('hidden'), 3200);
+      }
+
+      function formatDateVN(iso) {
+        if (!iso || !iso.includes('-')) return iso || '';
+        const [y, m, d] = iso.split('-');
+        return `${d}/${m}/${y}`;
+      }
+
+      function toIsoDate(vn) {
+        if (!vn || !vn.includes('/')) return '2026-11-20';
+        const [d, m, y] = vn.split('/');
+        return `${y}-${m}-${d}`;
+      }
+
+      function statusBadge(st) {
+        if (st === 'Đang hoạt động' || st === 'Đang công tác') return 'bg-success-container text-on-success-container';
+        if (st === 'Mới tiếp nhận') return 'bg-primary-container text-on-primary-container';
+        if (st === 'Đã chuyển công tác') return 'bg-warning-container text-on-warning-container';
+        return 'bg-surface-container text-on-surface-variant';
+      }
+
+      function typeBadge(type) {
+        return type === 'Tập thể'
+          ? 'bg-secondary-container text-on-secondary-container'
+          : 'bg-surface-container text-on-surface-variant';
+      }
+
+      function updateKPIs() {
+        const indivCount = subjects.filter((s) => s.type === 'Cá nhân').length;
+        const collCount = subjects.filter((s) => s.type === 'Tập thể').length;
+        document.getElementById('kpi-total-person').textContent = subjects.length;
+        document.getElementById('kpi-type-breakdown').textContent = `${indivCount} cá nhân · ${collCount} tập thể`;
+        document.getElementById('kpi-active-person').textContent = subjects.filter((p) => p.status === 'Đang hoạt động' || p.status === 'Mới tiếp nhận').length;
+        document.getElementById('kpi-new-person').textContent = subjects.filter((p) => p.status === 'Mới tiếp nhận').length;
+        document.getElementById('kpi-transferred-person').textContent = subjects.filter((p) => p.status === 'Đã chuyển công tác' || p.status === 'Ngừng quản lý').length;
+      }
+
+      function render() {
+        updateKPIs();
+        const q = document.getElementById('person-search').value.toLowerCase().trim();
+        const tp = document.getElementById('person-type-filter').value;
+        const grp = document.getElementById('person-group-filter').value;
+        const st = document.getElementById('person-status-filter').value;
+
+        let filtered = subjects.filter((p) => {
+          const matchQ = !q || p.id.toLowerCase().includes(q) || p.name.toLowerCase().includes(q) || (p.position || '').toLowerCase().includes(q);
+          const matchT = tp === 'all' || p.type === tp;
+          const matchG = grp === 'all' || p.group === grp;
+          const matchS = st === 'all' || p.status === st;
+          return matchQ && matchT && matchG && matchS;
+        });
+
+        filtered.sort((a, b) => {
+          const valA = a[sortField] || '';
+          const valB = b[sortField] || '';
+          return sortAsc ? valA.localeCompare(valB, 'vi') : valB.localeCompare(valA, 'vi');
+        });
+
+        const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+        if (page > totalPages) page = totalPages;
+        const slice = filtered.slice((page - 1) * pageSize, page * pageSize);
+
+        document.getElementById('person-count-label').textContent = `Hiển thị ${filtered.length} đối tượng`;
+        document.getElementById('person-page-info').textContent = `Trang ${page} / ${totalPages}`;
+        document.getElementById('person-prev').disabled = page <= 1;
+        document.getElementById('person-next').disabled = page >= totalPages;
+
+        document.getElementById('personnel-tbody').innerHTML = slice.map((p) => {
+          const isArchived = p.status === 'Đã chuyển công tác' || p.status === 'Ngừng quản lý';
+          const levelDisplay = p.type === 'Tập thể' ? p.orgLevel : p.rank;
+          const detailUrl = p.type === 'Tập thể'
+            ? `../subject-detail/ChiTietDoiTuong.html?id=${encodeURIComponent(p.id)}`
+            : `HoSoCaNhan.html?id=${encodeURIComponent(p.id)}`;
+          return `
+            <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+              <td class="px-md py-md font-mono text-body-sm text-on-surface tabular-nums whitespace-nowrap">${p.id}</td>
+              <td class="px-md py-md font-body text-body-md text-on-surface font-medium whitespace-nowrap">
+                <a href="${detailUrl}" class="hover:text-primary">${p.name}</a>
+              </td>
+              <td class="px-md py-md whitespace-nowrap">
+                <span class="inline-flex items-center px-sm py-xs rounded-full font-label text-label-md ${typeBadge(p.type)}">${p.type}</span>
+              </td>
+              <td class="px-md py-md font-body text-body-sm text-on-surface-variant whitespace-nowrap">${levelDisplay}</td>
+              <td class="px-md py-md font-body text-body-sm text-on-surface-variant whitespace-nowrap">${p.position || '—'}</td>
+              <td class="px-md py-md font-body text-body-sm text-on-surface-variant whitespace-nowrap">${p.group}</td>
+              <td class="px-md py-md font-mono text-body-sm text-outline tabular-nums whitespace-nowrap">${p.joined}</td>
+              <td class="px-md py-md whitespace-nowrap">
+                <span class="inline-flex items-center px-sm py-xs rounded-full font-label text-label-md ${statusBadge(p.status)}">${p.status}</span>
+              </td>
+              <td class="px-md py-md text-right whitespace-nowrap">
+                <div class="inline-flex items-center gap-sm">
+                  <a href="${detailUrl}" class="font-label text-label-md text-primary hover:underline">Chi tiết</a>
+                  <button type="button" data-edit="${p.id}" class="btn-edit font-label text-label-md text-on-surface hover:text-primary">Sửa</button>
+                  ${!isArchived ? `<button type="button" data-transfer="${p.id}" class="btn-transfer font-label text-label-md text-warning hover:underline">Chuyển công tác</button>` : ''}
+                  ${!isArchived ? `<button type="button" data-archive="${p.id}" class="btn-archive font-label text-label-md text-error hover:underline">Ngừng quản lý</button>` : ''}
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.btn-edit').forEach((b) => b.addEventListener('click', () => openEdit(b.dataset.edit)));
+        document.querySelectorAll('.btn-transfer').forEach((b) => b.addEventListener('click', () => openTransfer(b.dataset.transfer)));
+        document.querySelectorAll('.btn-archive').forEach((b) => b.addEventListener('click', () => openArchive(b.dataset.archive)));
+      }
+
+      function openAdd() {
+        editingId = null;
+        document.getElementById('person-modal-title').textContent = 'Thêm đối tượng thi đua';
+        document.getElementById('person-form-error').classList.add('hidden');
+        document.getElementById('edit-diff-preview').classList.add('hidden');
+        fType.disabled = false;
+        fType.value = 'Cá nhân';
+        document.getElementById('f-code').disabled = false;
+        document.getElementById('f-status').value = 'Đang hoạt động';
+        document.getElementById('f-name').value = '';
+        document.getElementById('f-position').value = '';
+        document.getElementById('f-collective-lead').value = '';
+        document.getElementById('f-note').value = '';
+        syncConditionalFields();
+        personModal.showModal();
+      }
+
+      function openEdit(id) {
+        const p = subjects.find((x) => x.id === id);
+        if (!p) return;
+        editingId = id;
+        document.getElementById('person-modal-title').textContent = `Cập nhật đối tượng: ${p.name}`;
+        document.getElementById('person-form-error').classList.add('hidden');
+        const diff = document.getElementById('edit-diff-preview');
+        diff.classList.remove('hidden');
+        diff.textContent = `Thông tin hiện tại: ${p.type} · ${p.type === 'Tập thể' ? p.orgLevel : p.rank} · ${p.group}`;
+        fType.value = p.type;
+        fType.disabled = true;
+        syncConditionalFields();
+        document.getElementById('f-code').value = p.id;
+        document.getElementById('f-code').disabled = true;
+        document.getElementById('f-status').value = p.status;
+        document.getElementById('f-name').value = p.name;
+        if (p.type === 'Cá nhân') {
+          document.getElementById('f-rank').value = p.rank || 'Chuyên viên';
+          document.getElementById('f-position').value = p.position || '';
+        } else {
+          document.getElementById('f-org-level').value = p.orgLevel || 'Tổ / Nhóm';
+          document.getElementById('f-collective-lead').value = p.collectiveLead || '';
+        }
+        document.getElementById('f-group').value = p.group;
+        document.getElementById('f-joined').value = toIsoDate(p.joined);
+        document.getElementById('f-note').value = p.note || '';
+        personModal.showModal();
+      }
+
+      function openTransfer(id) {
+        const p = subjects.find((x) => x.id === id);
+        if (!p) return;
+        targetActionId = id;
+        document.getElementById('tr-person-name').textContent = `${p.name} (${p.id}) — Hiện tại: ${p.group}`;
+        const activeOrgs = loadActiveOrgs().filter((o) => o.name !== p.group);
+        document.getElementById('tr-dest').innerHTML =
+          activeOrgs.map((o) => `<option value="${o.name}">Điều chuyển nội bộ sang: ${o.name} (${o.level})</option>`).join('') +
+          `<option value="__EXTERNAL__">Chuyển công tác ra ngoài hệ thống</option>`;
+        document.getElementById('tr-reason').value = '';
+        transferModal.showModal();
+      }
+
+      function openArchive(id) {
+        const p = subjects.find((x) => x.id === id);
+        if (!p) return;
+        targetActionId = id;
+        document.getElementById('arch-body').textContent = `Hồ sơ của ${p.name} (${p.id}) sẽ chuyển sang trạng thái "Ngừng quản lý" và không hiển thị trong danh sách chấm điểm kỳ tới. Dữ liệu lịch sử vẫn được giữ nguyên.`;
+        archiveModal.showModal();
+      }
+
+      document.getElementById('open-add-person').addEventListener('click', openAdd);
+      document.getElementById('close-person-modal').addEventListener('click', () => personModal.close());
+      document.getElementById('cancel-person-modal').addEventListener('click', () => personModal.close());
+
+      document.getElementById('save-person-modal').addEventListener('click', () => {
+        const type = fType.value;
+        const code = document.getElementById('f-code').value.trim();
+        const name = document.getElementById('f-name').value.trim();
+        const status = document.getElementById('f-status').value;
+        const pos = document.getElementById('f-position').value.trim();
+        const err = document.getElementById('person-form-error');
+
+        if (!code || !name || (type === 'Cá nhân' && !pos)) {
+          err.textContent = type === 'Cá nhân'
+            ? 'Vui lòng nhập đầy đủ Mã đối tượng, Tên đối tượng và Chức vụ.'
+            : 'Vui lòng nhập đầy đủ Mã đối tượng và Tên đối tượng.';
+          err.classList.remove('hidden');
+          return;
+        }
+
+        const record = {
+          id: code,
+          type,
+          name,
+          rank: type === 'Cá nhân' ? document.getElementById('f-rank').value : '',
+          orgLevel: type === 'Tập thể' ? document.getElementById('f-org-level').value : '',
+          position: type === 'Cá nhân' ? pos : '—',
+          collectiveLead: type === 'Tập thể' ? document.getElementById('f-collective-lead').value.trim() : '',
+          group: document.getElementById('f-group').value,
+          joined: formatDateVN(document.getElementById('f-joined').value),
+          status,
+          note: document.getElementById('f-note').value.trim()
+        };
+
+        if (editingId) {
+          const idx = subjects.findIndex((x) => x.id === editingId);
+          const prev = subjects[idx];
+          const logEntry = `30/11/2026: Cập nhật thông tin (${prev.group}, ${prev.status}) → (${record.group}, ${record.status})`;
+          subjects[idx] = { ...prev, ...record, changes: [logEntry, ...(prev.changes || [])] };
+          showToast(`Đã cập nhật đối tượng ${record.name}.`);
+        } else {
+          if (subjects.some((x) => x.id === code)) {
+            err.textContent = `Mã đối tượng ${code} đã tồn tại trong hệ thống.`;
+            err.classList.remove('hidden');
+            return;
+          }
+          subjects.unshift({ ...record, changes: [`${record.joined}: Thêm mới đối tượng (${record.type}) vào ${record.group}`] });
+          showToast(`Đã thêm ${record.name} vào danh sách đối tượng chấm điểm.`);
+        }
+
+        saveSubjects(subjects);
+        personModal.close();
+        render();
+      });
+
+      document.getElementById('tr-cancel').addEventListener('click', () => transferModal.close());
+      document.getElementById('tr-confirm').addEventListener('click', () => {
+        const reason = document.getElementById('tr-reason').value.trim();
+        if (!reason) {
+          showToast('Vui lòng nhập lý do chuyển.');
+          document.getElementById('tr-reason').focus();
+          return;
+        }
+        const p = subjects.find((x) => x.id === targetActionId);
+        const trDate = formatDateVN(document.getElementById('tr-date').value);
+        const dest = document.getElementById('tr-dest').value;
+        const oldGroup = p.group;
+        if (dest === '__EXTERNAL__') {
+          p.status = 'Đã chuyển công tác';
+          p.changes = [`${trDate}: Chuyển công tác ra ngoài hệ thống (${reason})`, ...(p.changes || [])];
+          showToast(`Đã chuyển công tác ${p.name}. Lịch sử điểm vẫn được giữ nguyên.`);
+        } else {
+          p.group = dest;
+          p.status = 'Đang hoạt động';
+          p.changes = [`${trDate}: Điều chuyển từ ${oldGroup} → ${dest} (${reason})`, ...(p.changes || [])];
+          showToast(`Đã điều chuyển ${p.name} sang ${dest}. Lịch sử cũ được bảo toàn.`);
+        }
+        saveSubjects(subjects);
+        transferModal.close();
+        render();
+      });
+
+      document.getElementById('arch-cancel').addEventListener('click', () => archiveModal.close());
+      document.getElementById('arch-confirm').addEventListener('click', () => {
+        const p = subjects.find((x) => x.id === targetActionId);
+        p.status = 'Ngừng quản lý';
+        p.changes = [`30/11/2026: Chuyển trạng thái Ngừng quản lý`, ...(p.changes || [])];
+        saveSubjects(subjects);
+        archiveModal.close();
+        render();
+        showToast(`Đã chuyển ${p.name} sang trạng thái Ngừng quản lý.`);
+      });
+
+      document.getElementById('person-search').addEventListener('input', () => { page = 1; render(); });
+      document.getElementById('person-type-filter').addEventListener('change', () => { page = 1; render(); });
+      document.getElementById('person-group-filter').addEventListener('change', () => { page = 1; render(); });
+      document.getElementById('person-status-filter').addEventListener('change', () => { page = 1; render(); });
+      document.getElementById('sort-code-btn').addEventListener('click', () => { sortField = 'id'; sortAsc = !sortAsc; render(); });
+      document.getElementById('sort-name-btn').addEventListener('click', () => { sortField = 'name'; sortAsc = !sortAsc; render(); });
+      document.getElementById('person-prev').addEventListener('click', () => { if (page > 1) { page--; render(); } });
+      document.getElementById('person-next').addEventListener('click', () => { page++; render(); });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

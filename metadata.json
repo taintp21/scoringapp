@@ -1,0 +1,8 @@
+{
+  "name": "Hệ thống Quản lý Thi đua Tháng",
+  "description": "Cổng thông tin nội bộ theo dõi, chấm điểm, xếp hạng và xếp loại thi đua hàng tháng theo từng cấp bậc tổ chức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

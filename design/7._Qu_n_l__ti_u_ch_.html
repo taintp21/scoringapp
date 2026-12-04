@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý tiêu chí — Thi đua Tháng</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80f1b88b573656a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174468',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E4F7',
+        'on-primary-container': '#0E2D47',
+        'secondary': '#516070',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E8EDF3',
+        'on-secondary-container': '#243240',
+        'tertiary': '#614002',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEEDB',
+        'on-tertiary-container': '#442C00',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D9F2E2',
+        'on-success-container': '#0E4222',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCEBC8',
+        'on-warning-container': '#593800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'background': '#F9F9FC',
+        'on-background': '#1A1C1E',
+        'surface': '#F9F9FC',
+        'surface-dim': '#E2E2E6',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F3F7',
+        'surface-container': '#EEEDF1',
+        'surface-container-high': '#E8E8EB',
+        'surface-container-highest': '#E2E2E6',
+        'on-surface': '#1A1C1E',
+        'surface-variant': '#E8EDF3',
+        'on-surface-variant': '#42474E',
+        'outline': '#72777F',
+        'outline-variant': '#D5DAE0',
+        'inverse-surface': '#2F3033',
+        'inverse-on-surface': '#F1F0F4',
+        'inverse-primary': '#A2CAF5',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+    <!-- Left Sidebar -->
+    <aside class="w-60 shrink-0 min-h-screen bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="h-16 px-lg flex items-center gap-md border-b border-outline-variant">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">Thi đua Tháng</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Hệ thống đánh giá</p>
+          </div>
+        </div>
+
+        <nav aria-label="Điều hướng chính" class="p-md flex flex-col gap-xs">
+          <a href="../dashboard/TongQuan.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Tổng quan</span>
+          </a>
+          <a href="../scoring/ChamDiemThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">Chấm điểm thi đua</span>
+          </a>
+          <a href="../subjects/DoiTuongThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Đối tượng thi đua</span>
+          </a>
+          <a href="../personnel/QuanLyCaNhan.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+            <span data-design-text-token="label-lg">Quản lý cá nhân</span>
+          </a>
+          <a href="../ranking/BangXepHang.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">leaderboard</span>
+            <span data-design-text-token="label-lg">Bảng xếp hạng</span>
+          </a>
+          <a href="../classification/XepLoaiNhiemVu.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-lg">Xếp loại nhiệm vụ</span>
+          </a>
+          <a href="../history/LichSuChamDiem.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-lg">Lịch sử chấm điểm</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html" aria-current="page" class="flex items-center gap-md px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rule</span>
+            <span data-design-text-token="label-lg">Quản lý tiêu chí</span>
+          </a>
+          <a href="../users/QuanLyNguoiDung.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-lg">Quản lý người dùng</span>
+          </a>
+          <a href="#cai-dat" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Cài đặt</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-md border-t border-outline-variant bg-surface-container-low">
+        <p class="font-label text-label-md text-on-surface-variant">Quyền cấu hình</p>
+        <p class="font-body text-body-sm text-on-surface">Quản lý hệ thống</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-16 sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-xl flex items-center justify-between gap-lg">
+        <div class="flex items-center gap-md min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface truncate">Quản lý tiêu chí &amp; quy tắc tính điểm</h1>
+        </div>
+        <div class="flex items-center gap-sm pl-md border-l border-outline-variant">
+          <div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md">TN</div>
+          <div class="hidden sm:block">
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface leading-tight">Trần Hoàng Nam</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Quản lý hệ thống</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-xl flex flex-col gap-xl max-w-7xl w-full mx-auto">
+        <!-- Scoring Formula Configuration -->
+        <section id="cai-dat" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-wrap items-center justify-between gap-lg">
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Công thức tính điểm tổng kết tháng</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Cấu hình công thức áp dụng chung cho toàn bộ các cấp thi đua</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-md">
+            <select id="formula-select" class="rounded border-outline-variant bg-surface-container-low font-mono text-body-sm text-on-surface py-sm px-md">
+              <option value="standard" selected>Điểm tổng = Tiêu chí + Điểm cộng − Điểm trừ</option>
+              <option value="capped">Điểm tổng = Min(100, Tiêu chí + Điểm cộng − Điểm trừ)</option>
+              <option value="weighted">Điểm tổng = (Tiêu chí × 1.0) + Điểm cộng − (Điểm trừ × 1.5)</option>
+            </select>
+            <button type="button" id="save-formula-btn" class="px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container">Lưu công thức</button>
+          </div>
+        </section>
+
+        <!-- Category Tabs + Add Button -->
+        <section class="flex flex-wrap items-center justify-between gap-md">
+          <div class="inline-flex rounded border border-outline-variant bg-surface-container-lowest p-xs gap-xs" role="tablist">
+            <button type="button" data-cat="all" class="cat-tab px-md py-xs rounded bg-primary text-on-primary font-label text-label-md">Tất cả</button>
+            <button type="button" data-cat="Tiêu chí chính" class="cat-tab px-md py-xs rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Tiêu chí chính</button>
+            <button type="button" data-cat="Tiêu chí phụ" class="cat-tab px-md py-xs rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Tiêu chí phụ</button>
+            <button type="button" data-cat="Điểm cộng" class="cat-tab px-md py-xs rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Điểm cộng</button>
+            <button type="button" data-cat="Điểm trừ" class="cat-tab px-md py-xs rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md">Điểm trừ</button>
+          </div>
+
+          <button type="button" id="open-add-criterion" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-sm px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container">
+            <span class="material-symbols-outlined text-[18px]">add</span>
+            <span>Thêm tiêu chí mới</span>
+          </button>
+        </section>
+
+        <!-- Criteria Table -->
+        <section data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container-low border-b border-outline-variant">
+                <tr>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase">Tên tiêu chí</th>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase">Nhóm</th>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase text-right">Điểm tối đa</th>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase text-right">Mặc định</th>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase">Cấp áp dụng</th>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase">Trạng thái</th>
+                  <th class="px-lg py-md font-label text-label-md text-on-surface-variant uppercase text-right">Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="criteria-tbody" class="divide-y divide-outline-variant"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Add/Edit Criterion Modal -->
+  <dialog id="criterion-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-lg bg-surface-container-lowest border border-outline-variant p-0 shadow-lg w-full max-w-lg backdrop:bg-scrim/40">
+    <header class="flex items-start justify-between gap-md p-xl border-b border-outline-variant">
+      <div>
+        <h2 class="font-title text-title-lg text-on-surface">Thêm / Cập nhật tiêu chí</h2>
+        <p class="font-body text-body-sm text-on-surface-variant">Thiết lập điểm tối đa và phạm vi áp dụng</p>
+      </div>
+      <button type="button" id="close-crit-modal" aria-label="Đóng" class="p-xs rounded text-on-surface-variant hover:bg-surface-container-low">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+    <div class="p-xl flex flex-col gap-md">
+      <div>
+        <label for="crit-name" class="block font-label text-label-md text-on-surface-variant mb-xs">Tên tiêu chí</label>
+        <input type="text" id="crit-name" placeholder="Ví dụ: Hoàn thành chỉ tiêu tuần" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md">
+      </div>
+      <div class="grid grid-cols-2 gap-md">
+        <div>
+          <label for="crit-cat" class="block font-label text-label-md text-on-surface-variant mb-xs">Nhóm tiêu chí</label>
+          <select id="crit-cat" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md py-sm px-md">
+            <option>Tiêu chí chính</option>
+            <option>Tiêu chí phụ</option>
+            <option>Điểm cộng</option>
+            <option>Điểm trừ</option>
+          </select>
+        </div>
+        <div>
+          <label for="crit-max" class="block font-label text-label-md text-on-surface-variant mb-xs">Điểm tối đa</label>
+          <input type="number" id="crit-max" value="10" class="w-full rounded border-outline-variant bg-surface-container-low font-mono text-mono-md py-sm px-md">
+        </div>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-sm px-xl py-lg bg-surface-container-low border-t border-outline-variant">
+      <button type="button" id="cancel-crit-modal" class="px-lg py-sm rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg">Hủy</button>
+      <button type="button" id="save-crit-modal" class="px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg">Lưu tiêu chí</button>
+    </footer>
+  </dialog>
+
+  <div id="toast" role="status" class="hidden fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-lg py-md rounded-md shadow-lg font-body text-body-md">
+    <span id="toast-msg"></span>
+  </div>
+
+  <script>
+    (function () {
+      const criteria = [
+        { name: 'A. Thực hiện nhiệm vụ chuyên môn', desc: 'Nhóm tiêu chí trọng tâm về tiến độ và chất lượng', cat: 'Tiêu chí chính', max: 45, def: 40, levels: 'Tất cả cấp', active: true },
+        { name: 'A1. Hoàn thành chỉ tiêu công việc đúng tiến độ', desc: 'Đánh giá theo sản phẩm bàn giao tháng', cat: 'Tiêu chí phụ', max: 25, def: 22, levels: 'Cá nhân, Tổ / Nhóm', active: true },
+        { name: 'B. Chấp hành kỷ luật & nội quy', desc: 'Tuân thủ giờ giấc và quy chế cơ quan', cat: 'Tiêu chí chính', max: 35, def: 30, levels: 'Tất cả cấp', active: true },
+        { name: 'C. Học tập, rèn luyện & phong trào', desc: 'Tham gia đào tạo và sinh hoạt chuyên đề', cat: 'Tiêu chí chính', max: 20, def: 17, levels: 'Tất cả cấp', active: true },
+        { name: 'Đề xuất sáng kiến cải tiến quy trình', desc: 'Áp dụng hiệu quả trong đơn vị', cat: 'Điểm cộng', max: 5, def: 4, levels: 'Cá nhân, Tổ / Nhóm', active: true },
+        { name: 'Nộp báo cáo chậm thời hạn quy định', desc: 'Trừ điểm theo số lần vi phạm trong tháng', cat: 'Điểm trừ', max: 5, def: 1.5, levels: 'Tất cả cấp', active: true }
+      ];
+
+      let activeCat = 'all';
+      const modal = document.getElementById('criterion-modal');
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        t.classList.remove('hidden');
+        setTimeout(() => t.classList.add('hidden'), 3000);
+      }
+
+      function render() {
+        const filtered = criteria.filter((c) => activeCat === 'all' || c.cat === activeCat);
+        document.getElementById('criteria-tbody').innerHTML = filtered.map((c, idx) => `
+          <tr class="hover:bg-surface-container-low">
+            <td class="px-lg py-md">
+              <p class="font-body text-body-md text-on-surface font-medium">${c.name}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">${c.desc}</p>
+            </td>
+            <td class="px-lg py-md font-body text-body-sm text-on-surface-variant">${c.cat}</td>
+            <td class="px-lg py-md font-mono text-mono-md text-on-surface text-right tabular-nums">${c.max}</td>
+            <td class="px-lg py-md font-mono text-mono-md text-on-surface-variant text-right tabular-nums">${c.def}</td>
+            <td class="px-lg py-md font-body text-body-sm text-on-surface-variant">${c.levels}</td>
+            <td class="px-lg py-md">
+              <span class="inline-flex items-center px-sm py-xs rounded-full font-label text-label-md ${c.active ? 'bg-success-container text-on-success-container' : 'bg-surface-container text-on-surface-variant'}">${c.active ? 'Đang áp dụng' : 'Tạm ngưng'}</span>
+            </td>
+            <td class="px-lg py-md text-right whitespace-nowrap">
+              <button type="button" data-toggle="${idx}" class="toggle-crit whitespace-nowrap font-label text-label-md text-primary hover:underline">${c.active ? 'Tạm ngưng' : 'Kích hoạt'}</button>
+            </td>
+          </tr>
+        `).join('');
+
+        document.querySelectorAll('.toggle-crit').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const c = filtered[parseInt(btn.dataset.toggle, 10)];
+            c.active = !c.active;
+            render();
+            showToast(`Đã cập nhật trạng thái tiêu chí "${c.name}".`);
+          });
+        });
+      }
+
+      document.querySelectorAll('.cat-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeCat = tab.dataset.cat;
+          document.querySelectorAll('.cat-tab').forEach((t) => {
+            t.className = 'cat-tab px-md py-xs rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-md';
+          });
+          tab.className = 'cat-tab px-md py-xs rounded bg-primary text-on-primary font-label text-label-md';
+          render();
+        });
+      });
+
+      document.getElementById('open-add-criterion').addEventListener('click', () => modal.showModal());
+      document.getElementById('close-crit-modal').addEventListener('click', () => modal.close());
+      document.getElementById('cancel-crit-modal').addEventListener('click', () => modal.close());
+      document.getElementById('save-crit-modal').addEventListener('click', () => {
+        const name = document.getElementById('crit-name').value.trim();
+        if (!name) return;
+        criteria.unshift({
+          name,
+          desc: 'Tiêu chí mới được thêm vào kỳ tháng 11/2026',
+          cat: document.getElementById('crit-cat').value,
+          max: parseFloat(document.getElementById('crit-max').value) || 10,
+          def: 0,
+          levels: 'Tất cả cấp',
+          active: true
+        });
+        document.getElementById('crit-name').value = '';
+        modal.close();
+        render();
+        showToast('Đã thêm tiêu chí mới thành công.');
+      });
+
+      document.getElementById('save-formula-btn').addEventListener('click', () => {
+        showToast('Đã lưu cấu hình công thức tính điểm.');
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

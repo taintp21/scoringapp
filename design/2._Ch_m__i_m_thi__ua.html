@@ -1,0 +1,689 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chấm điểm thi đua — Thi đua Tháng</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80f1b88b573656a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174468',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E4F7',
+        'on-primary-container': '#0E2D47',
+        'secondary': '#516070',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E8EDF3',
+        'on-secondary-container': '#243240',
+        'tertiary': '#614002',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEEDB',
+        'on-tertiary-container': '#442C00',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D9F2E2',
+        'on-success-container': '#0E4222',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCEBC8',
+        'on-warning-container': '#593800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'background': '#F9F9FC',
+        'on-background': '#1A1C1E',
+        'surface': '#F9F9FC',
+        'surface-dim': '#E2E2E6',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F3F7',
+        'surface-container': '#EEEDF1',
+        'surface-container-high': '#E8E8EB',
+        'surface-container-highest': '#E2E2E6',
+        'on-surface': '#1A1C1E',
+        'surface-variant': '#E8EDF3',
+        'on-surface-variant': '#42474E',
+        'outline': '#72777F',
+        'outline-variant': '#D5DAE0',
+        'inverse-surface': '#2F3033',
+        'inverse-on-surface': '#F1F0F4',
+        'inverse-primary': '#A2CAF5',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+    <!-- Left Sidebar -->
+    <aside class="w-60 shrink-0 min-h-screen bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="h-16 px-lg flex items-center gap-md border-b border-outline-variant">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">Thi đua Tháng</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Hệ thống đánh giá</p>
+          </div>
+        </div>
+
+        <nav aria-label="Điều hướng chính" class="p-md flex flex-col gap-xs">
+          <a href="../dashboard/TongQuan.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Tổng quan</span>
+          </a>
+          <a href="../scoring/ChamDiemThiDua.html" aria-current="page" class="flex items-center gap-md px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">Chấm điểm thi đua</span>
+          </a>
+          <a href="../subjects/DoiTuongThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Đối tượng thi đua</span>
+          </a>
+          <a href="../personnel/QuanLyCaNhan.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+            <span data-design-text-token="label-lg">Quản lý cá nhân</span>
+          </a>
+          <a href="../ranking/BangXepHang.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">leaderboard</span>
+            <span data-design-text-token="label-lg">Bảng xếp hạng</span>
+          </a>
+          <a href="../classification/XepLoaiNhiemVu.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-lg">Xếp loại nhiệm vụ</span>
+          </a>
+          <a href="../history/LichSuChamDiem.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-lg">Lịch sử chấm điểm</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rule</span>
+            <span data-design-text-token="label-lg">Quản lý tiêu chí</span>
+          </a>
+          <a href="../users/QuanLyNguoiDung.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-lg">Quản lý người dùng</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html#cai-dat" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Cài đặt</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-md border-t border-outline-variant bg-surface-container-low">
+        <label for="role-switcher" class="block font-label text-label-md text-on-surface-variant mb-xs">Chế độ hiển thị vai trò</label>
+        <select id="role-switcher" class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-sm py-xs px-sm focus:border-primary focus:ring-primary">
+          <option value="officer" selected>Người chấm</option>
+          <option value="reviewer">Quản lý hệ thống</option>
+        </select>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-16 sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-xl flex items-center justify-between gap-lg">
+        <div class="flex items-center gap-md min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface truncate">Chấm điểm thi đua</h1>
+          <span class="text-outline-variant">/</span>
+          <select id="header-month" aria-label="Chọn tháng thi đua" class="rounded border-outline-variant bg-surface-container-low text-on-surface font-label text-label-lg py-xs px-md focus:border-primary focus:ring-primary">
+            <option value="2026-11" selected>Tháng 11 năm 2026</option>
+            <option value="2026-10">Tháng 10 năm 2026</option>
+            <option value="2026-09">Tháng 09 năm 2026</option>
+          </select>
+        </div>
+
+        <div class="flex items-center gap-md">
+          <div class="relative w-64 hidden md:block">
+            <span class="material-symbols-outlined text-[18px] text-outline absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input type="search" placeholder="Tìm tiêu chí hoặc đối tượng..." class="w-full pl-9 pr-3 py-xs rounded border-outline-variant bg-surface-container-low text-on-surface font-body text-body-sm placeholder:text-outline focus:border-primary focus:ring-primary">
+          </div>
+          <button type="button" aria-label="Thông báo" class="relative inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span>
+          </button>
+          <div class="flex items-center gap-sm pl-md border-l border-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md">MA</div>
+            <div class="hidden sm:block">
+              <p id="header-user-name" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface leading-tight">Nguyễn Minh An</p>
+              <p id="header-user-role" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Người chấm</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-xl flex flex-col gap-xl max-w-7xl w-full mx-auto">
+        <!-- Context Selection Bar -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-lg grid grid-cols-1 md:grid-cols-3 gap-lg items-end">
+          <div>
+            <label for="score-level" class="block font-label text-label-md text-on-surface-variant mb-xs">Cấp thi đua</label>
+            <select id="score-level" class="w-full rounded border-outline-variant bg-surface-container-low text-on-surface font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary">
+              <option value="Cá nhân">Cá nhân</option>
+              <option value="Cấp 1">Tổ chức Cấp 1 – Các Ban</option>
+              <option value="Cấp 2">Tổ chức Cấp 2 – Đơn vị trực thuộc</option>
+              <option value="Cấp 3">Tổ chức Cấp 3 – Đơn vị độc lập</option>
+            </select>
+          </div>
+          <div>
+            <label for="score-subject" class="block font-label text-label-md text-on-surface-variant mb-xs">Đối tượng được chấm</label>
+            <select id="score-subject" class="w-full rounded border-outline-variant bg-surface-container-low text-on-surface font-body text-body-md py-sm px-md focus:border-primary focus:ring-primary"><option value="NV-001">Nguyễn Minh An — Ban Tham mưu (Đang hoạt động)</option><option value="NV-002">Trần Hoàng Nam — Ban Chính trị (Đang hoạt động)</option><option value="NV-003">Lê Quốc Bình — Đại đội 10 (Đang hoạt động)</option><option value="NV-004">Phạm Thị Lan — Ban Hậu cần - Kỹ thuật (Đang hoạt động)</option><option value="NV-005">Vũ Đức Thắng — Tiểu đoàn 93 (Mới tiếp nhận)</option></select>
+          </div>
+          <div class="flex items-center justify-between md:justify-end gap-md">
+            <div class="text-left md:text-right">
+              <p class="font-label text-label-md text-on-surface-variant">Trạng thái hồ sơ</p>
+              <span id="record-status-badge" data-component-id="badge-neutral" data-component-type="badge" data-component-variant="neutral" class="inline-flex items-center px-sm py-xs rounded-full bg-surface-container text-on-surface-variant font-label text-label-md">Đang chấm điểm</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Reviewer Comment Alert (when returned for correction) -->
+        
+
+        <!-- Two-Column Workspace: Left Form + Right Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+          <!-- Left: Criteria + Bonus/Penalty + Direct Adjustment -->
+          <div class="lg:col-span-8 flex flex-col gap-xl">
+            <!-- Main & Secondary Criteria -->
+            <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden">
+              <header class="px-xl py-lg border-b border-outline-variant flex items-center justify-between">
+                <div>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">1. Chấm điểm theo tiêu chí chính &amp; phụ</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tổng điểm tối đa các tiêu chí: 100 điểm</p>
+                </div>
+                <span class="font-mono text-mono-md text-primary tabular-nums" id="criteria-subtotal-badge">88.0 / 100</span>
+              </header>
+
+              <div class="divide-y divide-outline-variant">
+                <!-- Main Criterion 1 -->
+                <div class="p-xl flex flex-col gap-md">
+                  <div class="flex items-center justify-between">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">A. Thực hiện nhiệm vụ chuyên môn (Tối đa 45 điểm)</h3>
+                    <span class="font-mono text-mono-md text-on-surface tabular-nums" id="group-a-total">40.0 / 45</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-center bg-surface-container-low p-md rounded">
+                    <div class="sm:col-span-7">
+                      <p class="font-body text-body-md text-on-surface font-medium">A1. Hoàn thành chỉ tiêu công việc đúng tiến độ</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Đánh giá chất lượng và thời hạn bàn giao hồ sơ tháng</p>
+                    </div>
+                    <div class="sm:col-span-2 text-right font-mono text-body-sm text-on-surface-variant tabular-nums">Tối đa: 25</div>
+                    <div class="sm:col-span-3">
+                      <input type="number" min="0" max="25" step="0.5" value="22.5" data-group="A" class="criteria-input w-full rounded border-outline-variant bg-surface-container-lowest text-right font-mono text-mono-md text-on-surface py-xs px-sm focus:border-primary focus:ring-primary tabular-nums">
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-center bg-surface-container-low p-md rounded">
+                    <div class="sm:col-span-7">
+                      <p class="font-body text-body-md text-on-surface font-medium">A2. Chất lượng báo cáo &amp; phối hợp nhóm</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Độ chính xác số liệu và tinh thần hỗ trợ đồng đội</p>
+                    </div>
+                    <div class="sm:col-span-2 text-right font-mono text-body-sm text-on-surface-variant tabular-nums">Tối đa: 20</div>
+                    <div class="sm:col-span-3">
+                      <input type="number" min="0" max="20" step="0.5" value="17.5" data-group="A" class="criteria-input w-full rounded border-outline-variant bg-surface-container-lowest text-right font-mono text-mono-md text-on-surface py-xs px-sm focus:border-primary focus:ring-primary tabular-nums">
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Main Criterion 2 -->
+                <div class="p-xl flex flex-col gap-md">
+                  <div class="flex items-center justify-between">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">B. Chấp hành kỷ luật &amp; nội quy (Tối đa 35 điểm)</h3>
+                    <span class="font-mono text-mono-md text-on-surface tabular-nums" id="group-b-total">31.0 / 35</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-center bg-surface-container-low p-md rounded">
+                    <div class="sm:col-span-7">
+                      <p class="font-body text-body-md text-on-surface font-medium">B1. Tuân thủ thời gian làm việc &amp; quy chế</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Chấm công đầy đủ, đúng giờ, trang phục gọn gàng</p>
+                    </div>
+                    <div class="sm:col-span-2 text-right font-mono text-body-sm text-on-surface-variant tabular-nums">Tối đa: 20</div>
+                    <div class="sm:col-span-3">
+                      <input type="number" min="0" max="20" step="0.5" value="18.0" data-group="B" class="criteria-input w-full rounded border-outline-variant bg-surface-container-lowest text-right font-mono text-mono-md text-on-surface py-xs px-sm focus:border-primary focus:ring-primary tabular-nums">
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-center bg-surface-container-low p-md rounded">
+                    <div class="sm:col-span-7">
+                      <p class="font-body text-body-md text-on-surface font-medium">B2. Bảo quản trang thiết bị &amp; trật tự nội vụ</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Giữ gìn khu vực làm việc sạch sẽ, an toàn</p>
+                    </div>
+                    <div class="sm:col-span-2 text-right font-mono text-body-sm text-on-surface-variant tabular-nums">Tối đa: 15</div>
+                    <div class="sm:col-span-3">
+                      <input type="number" min="0" max="15" step="0.5" value="13.0" data-group="B" class="criteria-input w-full rounded border-outline-variant bg-surface-container-lowest text-right font-mono text-mono-md text-on-surface py-xs px-sm focus:border-primary focus:ring-primary tabular-nums">
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Main Criterion 3 -->
+                <div class="p-xl flex flex-col gap-md">
+                  <div class="flex items-center justify-between">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">C. Học tập, rèn luyện &amp; phong trào (Tối đa 20 điểm)</h3>
+                    <span class="font-mono text-mono-md text-on-surface tabular-nums" id="group-c-total">17.0 / 20</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-center bg-surface-container-low p-md rounded">
+                    <div class="sm:col-span-7">
+                      <p class="font-body text-body-md text-on-surface font-medium">C1. Tham gia đào tạo định kỳ &amp; hoạt động tập thể</p>
+                      <p class="font-body text-body-sm text-on-surface-variant">Tham gia đầy đủ các buổi sinh hoạt chuyên đề tháng</p>
+                    </div>
+                    <div class="sm:col-span-2 text-right font-mono text-body-sm text-on-surface-variant tabular-nums">Tối đa: 20</div>
+                    <div class="sm:col-span-3">
+                      <input type="number" min="0" max="20" step="0.5" value="17.0" data-group="C" class="criteria-input w-full rounded border-outline-variant bg-surface-container-lowest text-right font-mono text-mono-md text-on-surface py-xs px-sm focus:border-primary focus:ring-primary tabular-nums">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Bonus & Penalty Events -->
+            <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col gap-lg">
+              <div class="flex flex-wrap items-center justify-between gap-md">
+                <div>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">2. Điểm cộng &amp; Điểm trừ theo sự kiện</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Chọn từ danh mục quy định để tự động cộng hoặc trừ vào điểm tổng kết</p>
+                </div>
+                <div class="flex items-center gap-sm">
+                  <button type="button" id="open-bonus-modal" class="inline-flex items-center gap-xs px-md py-xs rounded bg-success-container text-on-success-container font-label text-label-md hover:opacity-90">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_circle</span>
+                    <span>Thêm điểm cộng</span>
+                  </button>
+                  <button type="button" id="open-penalty-modal" class="inline-flex items-center gap-xs px-md py-xs rounded bg-error-container text-on-error-container font-label text-label-md hover:opacity-90">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove_circle</span>
+                    <span>Thêm điểm trừ</span>
+                  </button>
+                </div>
+              </div>
+
+              <ul id="events-list" class="divide-y divide-outline-variant border border-outline-variant rounded">
+          <li class="px-lg py-md flex items-center justify-between gap-md">
+            <div>
+              <p class="font-body text-body-md text-on-surface font-medium">Đề xuất sáng kiến cải tiến quy trình báo cáo</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Điểm cộng · Ngày 12/11/2026</p>
+            </div>
+            <div class="flex items-center gap-md">
+              <span class="font-mono text-mono-md text-success font-semibold tabular-nums">+4.0</span>
+              <button type="button" data-idx="0" aria-label="Xóa sự kiện" class="remove-ev text-outline hover:text-error">
+                <span class="material-symbols-outlined text-[18px]">delete</span>
+              </button>
+            </div>
+          </li>
+        
+          <li class="px-lg py-md flex items-center justify-between gap-md">
+            <div>
+              <p class="font-body text-body-md text-on-surface font-medium">Nộp báo cáo tuần chậm 01 ngày</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Điểm trừ · Ngày 18/11/2026</p>
+            </div>
+            <div class="flex items-center gap-md">
+              <span class="font-mono text-mono-md text-error font-semibold tabular-nums">-1.5</span>
+              <button type="button" data-idx="1" aria-label="Xóa sự kiện" class="remove-ev text-outline hover:text-error">
+                <span class="material-symbols-outlined text-[18px]">delete</span>
+              </button>
+            </div>
+          </li>
+        </ul>
+            </section>
+
+            <!-- Direct Adjustment & Notes -->
+            <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col gap-md">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">3. Điều chỉnh trực tiếp &amp; Giải trình</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-md">
+                <div>
+                  <label for="manual-adjust" class="block font-label text-label-md text-on-surface-variant mb-xs">Điều chỉnh thủ công (+/-)</label>
+                  <input type="number" step="0.5" value="0" id="manual-adjust" class="w-full rounded border-outline-variant bg-surface-container-low font-mono text-mono-md text-on-surface py-sm px-md focus:border-primary focus:ring-primary tabular-nums">
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="adjust-reason" class="block font-label text-label-md text-on-surface-variant mb-xs">Lý do chỉnh sửa / Ghi chú hồ sơ <span class="text-error">*</span></label>
+                  <input type="text" id="adjust-reason" placeholder="Nhập lý do bắt buộc khi chỉnh sửa kết quả đã lưu hoặc điều chỉnh trực tiếp..." value="Đã bổ sung minh chứng sáng kiến cải tiến tháng 11." class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md text-on-surface py-sm px-md focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right: Sticky Score Summary Panel -->
+          <aside class="lg:col-span-4 lg:sticky lg:top-20">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-xl shadow-sm flex flex-col gap-lg">
+              <header class="border-b border-outline-variant pb-md">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Tổng hợp điểm tháng 11</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Công thức: Tiêu chí + Điểm cộng − Điểm trừ</p>
+              </header>
+
+              <dl class="flex flex-col gap-md">
+                <div class="flex items-center justify-between">
+                  <dt class="font-body text-body-md text-on-surface-variant">Điểm tiêu chí</dt>
+                  <dd id="sum-criteria" class="font-mono text-mono-md text-on-surface tabular-nums">88.0</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="font-body text-body-md text-on-surface-variant">Tổng điểm cộng</dt>
+                  <dd id="sum-bonus" class="font-mono text-mono-md text-success tabular-nums">+4.0</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="font-body text-body-md text-on-surface-variant">Tổng điểm trừ</dt>
+                  <dd id="sum-penalty" class="font-mono text-mono-md text-error tabular-nums">-1.5</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="font-body text-body-md text-on-surface-variant">Điều chỉnh trực tiếp</dt>
+                  <dd id="sum-manual" class="font-mono text-mono-md text-on-surface tabular-nums">+0.0</dd>
+                </div>
+                <div class="pt-md border-t border-outline-variant flex items-baseline justify-between">
+                  <dt class="font-title text-title-md text-on-surface">Điểm tổng kết</dt>
+                  <dd id="sum-final" data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">90.5</dd>
+                </div>
+              </dl>
+
+              <footer class="flex flex-col gap-sm pt-md border-t border-outline-variant">
+                <button type="button" id="btn-submit-review" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-sm px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+                  <span data-design-text-token="label-lg">Lưu kết quả</span>
+                </button>
+                <button type="button" id="btn-save-draft" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-sm px-lg py-sm rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Lưu bản nháp</span>
+                </button>
+              </footer>
+            </article>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Bonus/Penalty Modal -->
+  <dialog id="event-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-lg bg-surface-container-lowest border border-outline-variant p-0 shadow-lg w-full max-w-md backdrop:bg-scrim/40">
+    <header class="flex items-start justify-between gap-md p-xl border-b border-outline-variant">
+      <div>
+        <h2 id="event-modal-title" class="font-title text-title-lg text-on-surface">Thêm điểm cộng</h2>
+        <p class="font-body text-body-sm text-on-surface-variant">Chọn sự kiện từ danh mục quy định</p>
+      </div>
+      <button type="button" id="close-event-modal" aria-label="Đóng" class="p-xs rounded text-on-surface-variant hover:bg-surface-container-low">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+    <div class="p-xl flex flex-col gap-md">
+      <div>
+        <label for="event-preset" class="block font-label text-label-md text-on-surface-variant mb-xs">Sự kiện mẫu</label>
+        <select id="event-preset" class="w-full rounded border-outline-variant bg-surface-container-low font-body text-body-md text-on-surface py-sm px-md"></select>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-sm px-xl py-lg bg-surface-container-low border-t border-outline-variant">
+      <button type="button" id="cancel-event-modal" class="px-lg py-sm rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg">Hủy</button>
+      <button type="button" id="confirm-event-modal" class="px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg">Áp dụng</button>
+    </footer>
+  </dialog>
+
+  <!-- Toast -->
+  <div id="toast" role="status" class="hidden fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-lg py-md rounded-md shadow-lg font-body text-body-md flex items-center gap-sm">
+    <span class="material-symbols-outlined text-[18px] text-inverse-primary">check_circle</span>
+    <span id="toast-msg">Đã lưu thành công</span>
+  </div>
+
+  <script>
+    (function () {
+      let events = [
+        { title: 'Đề xuất sáng kiến cải tiến quy trình báo cáo', points: 4.0, type: 'bonus', date: '12/11/2026' },
+        { title: 'Nộp báo cáo tuần chậm 01 ngày', points: -1.5, type: 'penalty', date: '18/11/2026' }
+      ];
+
+      const presets = {
+        bonus: [
+          { title: 'Hoàn thành xuất sắc nhiệm vụ đột xuất', points: 3.0 },
+          { title: 'Hỗ trợ đơn vị bạn vượt tiến độ tháng', points: 2.5 },
+          { title: 'Đạt thành tích cao trong đợt kiểm tra định kỳ', points: 5.0 }
+        ],
+        penalty: [
+          { title: 'Đi làm muộn không báo trước', points: -1.0 },
+          { title: 'Sai sót số liệu báo cáo phải lập lại', points: -2.0 },
+          { title: 'Vi phạm quy chế bảo quản tài liệu', points: -3.0 }
+        ]
+      };
+
+      let modalMode = 'bonus';
+      const eventModal = document.getElementById('event-modal');
+      const eventPreset = document.getElementById('event-preset');
+      const eventsList = document.getElementById('events-list');
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        t.classList.remove('hidden');
+        setTimeout(() => t.classList.add('hidden'), 3000);
+      }
+
+      function recalc() {
+        const inputs = document.querySelectorAll('.criteria-input');
+        let groupTotals = { A: 0, B: 0, C: 0 };
+        let criteriaSum = 0;
+        inputs.forEach((inp) => {
+          const max = parseFloat(inp.max);
+          let val = parseFloat(inp.value) || 0;
+          if (val > max) { val = max; inp.value = max; }
+          if (val < 0) { val = 0; inp.value = 0; }
+          criteriaSum += val;
+          groupTotals[inp.dataset.group] += val;
+        });
+
+        document.getElementById('group-a-total').textContent = groupTotals.A.toFixed(1) + ' / 45';
+        document.getElementById('group-b-total').textContent = groupTotals.B.toFixed(1) + ' / 35';
+        document.getElementById('group-c-total').textContent = groupTotals.C.toFixed(1) + ' / 20';
+        document.getElementById('criteria-subtotal-badge').textContent = criteriaSum.toFixed(1) + ' / 100';
+
+        let bonus = 0, penalty = 0;
+        events.forEach((ev) => {
+          if (ev.points >= 0) bonus += ev.points;
+          else penalty += Math.abs(ev.points);
+        });
+
+        const manual = parseFloat(document.getElementById('manual-adjust').value) || 0;
+        const finalScore = Math.max(0, criteriaSum + bonus - penalty + manual);
+
+        document.getElementById('sum-criteria').textContent = criteriaSum.toFixed(1);
+        document.getElementById('sum-bonus').textContent = '+' + bonus.toFixed(1);
+        document.getElementById('sum-penalty').textContent = '-' + penalty.toFixed(1);
+        document.getElementById('sum-manual').textContent = (manual >= 0 ? '+' : '') + manual.toFixed(1);
+        document.getElementById('sum-final').textContent = finalScore.toFixed(1);
+      }
+
+      function renderEvents() {
+        eventsList.innerHTML = events.map((ev, idx) => `
+          <li class="px-lg py-md flex items-center justify-between gap-md">
+            <div>
+              <p class="font-body text-body-md text-on-surface font-medium">${ev.title}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">${ev.type === 'bonus' ? 'Điểm cộng' : 'Điểm trừ'} · Ngày ${ev.date}</p>
+            </div>
+            <div class="flex items-center gap-md">
+              <span class="font-mono text-mono-md ${ev.type === 'bonus' ? 'text-success' : 'text-error'} font-semibold tabular-nums">${ev.points >= 0 ? '+' : ''}${ev.points.toFixed(1)}</span>
+              <button type="button" data-idx="${idx}" aria-label="Xóa sự kiện" class="remove-ev text-outline hover:text-error">
+                <span class="material-symbols-outlined text-[18px]">delete</span>
+              </button>
+            </div>
+          </li>
+        `).join('');
+        document.querySelectorAll('.remove-ev').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            events.splice(parseInt(btn.dataset.idx, 10), 1);
+            renderEvents();
+            recalc();
+          });
+        });
+      }
+
+      document.querySelectorAll('.criteria-input').forEach((inp) => inp.addEventListener('input', recalc));
+      document.getElementById('manual-adjust').addEventListener('input', recalc);
+
+      function openModal(mode) {
+        modalMode = mode;
+        document.getElementById('event-modal-title').textContent = mode === 'bonus' ? 'Thêm điểm cộng' : 'Thêm điểm trừ';
+        eventPreset.innerHTML = presets[mode].map((p, i) => `<option value="${i}">${p.title} (${p.points > 0 ? '+' : ''}${p.points})</option>`).join('');
+        eventModal.showModal();
+      }
+
+      document.getElementById('open-bonus-modal').addEventListener('click', () => openModal('bonus'));
+      document.getElementById('open-penalty-modal').addEventListener('click', () => openModal('penalty'));
+      document.getElementById('close-event-modal').addEventListener('click', () => eventModal.close());
+      document.getElementById('cancel-event-modal').addEventListener('click', () => eventModal.close());
+      document.getElementById('confirm-event-modal').addEventListener('click', () => {
+        const picked = presets[modalMode][parseInt(eventPreset.value, 10)];
+        events.push({ title: picked.title, points: picked.points, type: modalMode, date: '30/11/2026' });
+        eventModal.close();
+        renderEvents();
+        recalc();
+        showToast('Đã cập nhật sự kiện điểm.');
+      });
+
+      document.getElementById('btn-save-draft').addEventListener('click', () => {
+        const b = document.getElementById('record-status-badge');
+        b.className = 'inline-flex items-center px-sm py-xs rounded-full bg-surface-container text-on-surface-variant font-label text-label-md';
+        b.textContent = 'Bản nháp';
+        showToast('Đã lưu bản nháp hồ sơ chấm điểm.');
+      });
+
+      document.getElementById('btn-submit-review').addEventListener('click', () => {
+        const subj = document.getElementById('score-subject');
+        const level = document.getElementById('score-level').value;
+        const reason = document.getElementById('adjust-reason').value.trim();
+        const total = document.getElementById('sum-final') ? document.getElementById('sum-final').textContent : '90.5';
+
+        try {
+          const scores = JSON.parse(localStorage.getItem('td_scores_v1') || '{}');
+          if (subj && scores[subj.value] && !reason) {
+            showToast('Vui lòng nhập lý do khi chỉnh sửa kết quả đã lưu.');
+            document.getElementById('adjust-reason').focus();
+            return;
+          }
+          if (subj) {
+            scores[subj.value] = {
+              score: parseFloat(total),
+              status: 'Đã lưu',
+              kind: level === 'Cá nhân' ? 'individual' : 'org',
+              level,
+              reason,
+              updated: '30/11/2026'
+            };
+          }
+          localStorage.setItem('td_scores_v1', JSON.stringify(scores));
+        } catch (e) {}
+
+        const b = document.getElementById('record-status-badge');
+        b.className = 'inline-flex items-center px-sm py-xs rounded-full bg-success-container text-on-success-container font-label text-label-md';
+        b.textContent = 'Đã lưu';
+        showToast('Đã lưu kết quả chấm điểm thành công.');
+      });
+
+      const defaultOrgs = [
+        { id: 'DV-001', name: 'Ban Tham mưu', level: 'Cấp 1', status: 'Đang hoạt động' },
+        { id: 'DV-002', name: 'Ban Chính trị', level: 'Cấp 1', status: 'Đang hoạt động' },
+        { id: 'DV-003', name: 'Ban Hậu cần - Kỹ thuật', level: 'Cấp 1', status: 'Đang hoạt động' },
+        { id: 'DV-004', name: 'Đại đội 10', level: 'Cấp 2', status: 'Đang hoạt động' },
+        { id: 'DV-005', name: 'Tiểu đoàn 93', level: 'Cấp 3', status: 'Đang hoạt động' },
+        { id: 'DV-006', name: 'Tiểu đoàn 123', level: 'Cấp 3', status: 'Đang hoạt động' }
+      ];
+
+      const defaultIndividuals = [
+        { id: 'NV-001', name: 'Nguyễn Minh An', group: 'Ban Tham mưu', status: 'Đang hoạt động' },
+        { id: 'NV-002', name: 'Trần Hoàng Nam', group: 'Ban Chính trị', status: 'Đang hoạt động' },
+        { id: 'NV-003', name: 'Lê Quốc Bình', group: 'Đại đội 10', status: 'Đang hoạt động' },
+        { id: 'NV-004', name: 'Phạm Thị Lan', group: 'Ban Hậu cần - Kỹ thuật', status: 'Đang hoạt động' },
+        { id: 'NV-005', name: 'Vũ Đức Thắng', group: 'Tiểu đoàn 93', status: 'Mới tiếp nhận' },
+        { id: 'NV-006', name: 'Đặng Quang Minh', group: 'Tiểu đoàn 123', status: 'Đang hoạt động' }
+      ];
+
+      function populateSubjects() {
+        const level = document.getElementById('score-level').value;
+        const sel = document.getElementById('score-subject');
+        if (!sel) return;
+
+        if (level === 'Cá nhân') {
+          let plist = defaultIndividuals;
+          try {
+            const rawP = localStorage.getItem('td_personnel');
+            if (rawP) {
+              const parsed = JSON.parse(rawP).filter((p) => p.status === 'Đang hoạt động' || p.status === 'Đang công tác' || p.status === 'Mới tiếp nhận');
+              if (parsed.length) plist = parsed;
+            }
+          } catch (e) {}
+          sel.innerHTML = plist.map((p) => `<option value="${p.id}">${p.name} — ${p.group} (${p.status})</option>`).join('');
+        } else {
+          let olist = defaultOrgs;
+          try {
+            const rawO = localStorage.getItem('td_orgs_v1');
+            if (rawO) {
+              const parsed = JSON.parse(rawO);
+              if (parsed.length) olist = parsed;
+            }
+          } catch (e) {}
+          const filtered = olist.filter((o) => o.status === 'Đang hoạt động' && o.level === level);
+          sel.innerHTML = filtered.length
+            ? filtered.map((o) => `<option value="${o.id}">${o.name} (${o.id} · ${o.level})</option>`).join('')
+            : `<option value="">Không có đơn vị thuộc ${level}</option>`;
+        }
+      }
+
+      document.getElementById('score-level').addEventListener('change', populateSubjects);
+      populateSubjects();
+      renderEvents();
+      recalc();
+    })();
+  </script>
+
+
+</body></html>

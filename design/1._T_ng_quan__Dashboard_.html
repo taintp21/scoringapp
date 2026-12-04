@@ -1,0 +1,518 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng quan — Thi đua Tháng</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80f1b88b573656a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#174468',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E4F7',
+        'on-primary-container': '#0E2D47',
+        'secondary': '#516070',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E8EDF3',
+        'on-secondary-container': '#243240',
+        'tertiary': '#614002',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEEDB',
+        'on-tertiary-container': '#442C00',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D9F2E2',
+        'on-success-container': '#0E4222',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCEBC8',
+        'on-warning-container': '#593800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'background': '#F9F9FC',
+        'on-background': '#1A1C1E',
+        'surface': '#F9F9FC',
+        'surface-dim': '#E2E2E6',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F3F3F7',
+        'surface-container': '#EEEDF1',
+        'surface-container-high': '#E8E8EB',
+        'surface-container-highest': '#E2E2E6',
+        'on-surface': '#1A1C1E',
+        'surface-variant': '#E8EDF3',
+        'on-surface-variant': '#42474E',
+        'outline': '#72777F',
+        'outline-variant': '#D5DAE0',
+        'inverse-surface': '#2F3033',
+        'inverse-on-surface': '#F1F0F4',
+        'inverse-primary': '#A2CAF5',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-surface">
+    <!-- Left Sidebar -->
+    <aside class="w-60 shrink-0 min-h-screen bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between">
+      <div>
+        <div class="h-16 px-lg flex items-center gap-md border-b border-outline-variant">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">Thi đua Tháng</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Hệ thống đánh giá</p>
+          </div>
+        </div>
+
+        <nav aria-label="Điều hướng chính" class="p-md flex flex-col gap-xs">
+          <a href="../dashboard/TongQuan.html" aria-current="page" class="flex items-center gap-md px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Tổng quan</span>
+          </a>
+          <a href="../scoring/ChamDiemThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="label-lg">Chấm điểm thi đua</span>
+          </a>
+          <a href="../subjects/DoiTuongThiDua.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Đối tượng thi đua</span>
+          </a>
+          <a href="../personnel/QuanLyCaNhan.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+            <span data-design-text-token="label-lg">Quản lý cá nhân</span>
+          </a>
+          <a href="../ranking/BangXepHang.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">leaderboard</span>
+            <span data-design-text-token="label-lg">Bảng xếp hạng</span>
+          </a>
+          <a href="../classification/XepLoaiNhiemVu.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-lg">Xếp loại nhiệm vụ</span>
+          </a>
+          <a href="../history/LichSuChamDiem.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-lg">Lịch sử chấm điểm</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rule</span>
+            <span data-design-text-token="label-lg">Quản lý tiêu chí</span>
+          </a>
+          <a href="../users/QuanLyNguoiDung.html" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-lg">Quản lý người dùng</span>
+          </a>
+          <a href="../criteria/QuanLyTieuChi.html#cai-dat" class="flex items-center gap-md px-md py-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Cài đặt</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-md border-t border-outline-variant bg-surface-container-low">
+        <label for="role-switcher" class="block font-label text-label-md text-on-surface-variant mb-xs">Chế độ hiển thị vai trò</label>
+        <select id="role-switcher" class="w-full rounded border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-sm py-xs px-sm focus:border-primary focus:ring-primary">
+          <option value="reviewer">Quản lý hệ thống</option>
+          <option value="officer">Người chấm</option>
+        </select>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="h-16 sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-xl flex items-center justify-between gap-lg">
+        <div class="flex items-center gap-md min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface truncate">Tổng quan thi đua</h1>
+          <span class="text-outline-variant">/</span>
+          <select id="header-month" aria-label="Chọn tháng thi đua" class="rounded border-outline-variant bg-surface-container-low text-on-surface font-label text-label-lg py-xs px-md focus:border-primary focus:ring-primary">
+            <option value="2026-11" selected>Tháng 11 năm 2026</option>
+            <option value="2026-10">Tháng 10 năm 2026</option>
+            <option value="2026-09">Tháng 09 năm 2026</option>
+          </select>
+        </div>
+
+        <div class="flex items-center gap-md">
+          <div class="relative w-64 hidden md:block">
+            <span class="material-symbols-outlined text-[18px] text-outline absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input type="search" id="global-search" placeholder="Tìm đối tượng, tổ, đơn vị..." class="w-full pl-9 pr-3 py-xs rounded border-outline-variant bg-surface-container-low text-on-surface font-body text-body-sm placeholder:text-outline focus:border-primary focus:ring-primary">
+          </div>
+
+          <div class="relative">
+            <button id="notif-btn" type="button" aria-label="Thông báo" class="relative inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container-low">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span>
+            </button>
+            <div id="notif-menu" class="hidden absolute right-0 mt-2 w-80 bg-surface-container-lowest border border-outline-variant rounded-md shadow-lg p-md z-30">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-sm">Thông báo gần đây</p>
+              <ul class="divide-y divide-outline-variant">
+                <li class="py-sm">
+                  <p class="font-body text-body-sm text-on-surface">Đại đội 10 đã cập nhật bảng điểm tháng 11.</p>
+                  <p class="font-label text-label-md text-outline">15 phút trước</p>
+                </li>
+                <li class="py-sm">
+                  <p class="font-body text-body-sm text-on-surface">Hồ sơ Lê Quốc Bình được cập nhật minh chứng.</p>
+                  <p class="font-label text-label-md text-outline">1 giờ trước</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-sm pl-md border-l border-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md">TN</div>
+            <div class="hidden sm:block">
+              <p id="header-user-name" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface leading-tight">Trần Hoàng Nam</p>
+              <p id="header-user-role" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Quản lý hệ thống</p>
+            </div>
+            <a href="../auth/DangNhap.html" title="Đăng xuất" aria-label="Đăng xuất" class="ml-xs inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-xl flex flex-col gap-xl max-w-7xl w-full mx-auto">
+        <!-- Filter Bar -->
+        <section class="flex flex-wrap items-center justify-between gap-md bg-surface-container-lowest border border-outline-variant rounded-md p-lg">
+          <div class="flex flex-wrap items-center gap-md">
+            <div>
+              <label for="filter-level" class="block font-label text-label-md text-on-surface-variant mb-xs">Cấp thi đua</label>
+              <select id="filter-level" class="rounded border-outline-variant bg-surface-container-low text-on-surface font-body text-body-sm py-xs px-md focus:border-primary focus:ring-primary">
+                <option value="all">Tất cả cấp</option>
+                <option value="Cá nhân">Cá nhân</option>
+                <option value="Cấp 1">Cấp 1 – Các Ban</option>
+                <option value="Cấp 2">Cấp 2 – Đơn vị trực thuộc</option>
+                <option value="Cấp 3">Cấp 3 – Đơn vị độc lập</option>
+              </select>
+            </div>
+            <div>
+              <label for="filter-group" class="block font-label text-label-md text-on-surface-variant mb-xs">Đơn vị</label>
+              <select id="filter-group" class="rounded border-outline-variant bg-surface-container-low text-on-surface font-body text-body-sm py-xs px-md focus:border-primary focus:ring-primary">
+                <option value="all">Tất cả đơn vị</option>
+                <option value="Ban Tham mưu">Ban Tham mưu</option>
+                <option value="Ban Chính trị">Ban Chính trị</option>
+                <option value="Ban Hậu cần - Kỹ thuật">Ban Hậu cần - Kỹ thuật</option>
+                <option value="Đại đội 10">Đại đội 10</option>
+                <option value="Tiểu đoàn 93">Tiểu đoàn 93</option>
+                <option value="Tiểu đoàn 123">Tiểu đoàn 123</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-sm">
+            <a href="../scoring/ChamDiemThiDua.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-sm px-lg py-sm rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="label-lg">Chấm điểm ngay</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Summary KPI Row -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Tiến độ chấm điểm</span>
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">donut_large</span>
+            </div>
+            <p data-design-text-token="display-md" class="font-display text-display-md text-primary tabular-nums">83.3%</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kỳ tháng 11 năm 2026</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Số đối tượng đã chấm</span>
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">check_circle</span>
+            </div>
+            <p data-design-text-token="display-md" class="font-display text-display-md text-success tabular-nums">10</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">6 cá nhân · 4 đơn vị</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Số đối tượng chưa chấm</span>
+              <span class="material-symbols-outlined text-[20px] text-warning" aria-hidden="true">pending_actions</span>
+            </div>
+            <p data-design-text-token="display-md" class="font-display text-display-md text-warning tabular-nums">2</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Đang ở trạng thái bản nháp</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Tổng lượt chấm trong tháng</span>
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">edit_note</span>
+            </div>
+            <p data-design-text-token="display-md" class="font-display text-display-md text-on-surface tabular-nums">18</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bao gồm cập nhật &amp; điều chỉnh</p>
+          </article>
+        </section>
+
+        <!-- Charts & Top 5 Grid -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-md">
+            <div class="flex items-center justify-between gap-md">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Xu hướng điểm trung bình theo tháng</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">So sánh điểm trung bình 6 tháng gần nhất (thang 100 điểm)</p>
+              </div>
+              <span class="font-mono text-label-md text-primary bg-primary-container text-on-primary-container px-sm py-xs rounded-full tabular-nums">TB T11: 91.2</span>
+            </div>
+            <div class="grid grid-cols-6 gap-md items-end h-44 pt-md border-b border-outline-variant pb-sm">
+              <div class="flex flex-col items-center gap-xs h-full justify-end">
+                <span class="font-mono text-label-md text-on-surface-variant tabular-nums">84.0</span>
+                <div class="w-full max-w-[36px] rounded-t bg-surface-container-high" style="height: 68%"></div>
+                <span class="font-label text-label-md text-outline">T6</span>
+              </div>
+              <div class="flex flex-col items-center gap-xs h-full justify-end">
+                <span class="font-mono text-label-md text-on-surface-variant tabular-nums">85.5</span>
+                <div class="w-full max-w-[36px] rounded-t bg-surface-container-high" style="height: 72%"></div>
+                <span class="font-label text-label-md text-outline">T7</span>
+              </div>
+              <div class="flex flex-col items-center gap-xs h-full justify-end">
+                <span class="font-mono text-label-md text-on-surface-variant tabular-nums">86.8</span>
+                <div class="w-full max-w-[36px] rounded-t bg-surface-container-high" style="height: 76%"></div>
+                <span class="font-label text-label-md text-outline">T8</span>
+              </div>
+              <div class="flex flex-col items-center gap-xs h-full justify-end">
+                <span class="font-mono text-label-md text-on-surface-variant tabular-nums">88.2</span>
+                <div class="w-full max-w-[36px] rounded-t bg-surface-container-high" style="height: 82%"></div>
+                <span class="font-label text-label-md text-outline">T9</span>
+              </div>
+              <div class="flex flex-col items-center gap-xs h-full justify-end">
+                <span class="font-mono text-label-md text-on-surface-variant tabular-nums">89.6</span>
+                <div class="w-full max-w-[36px] rounded-t bg-secondary-container" style="height: 86%"></div>
+                <span class="font-label text-label-md text-outline">T10</span>
+              </div>
+              <div class="flex flex-col items-center gap-xs h-full justify-end">
+                <span class="font-mono text-label-md text-primary font-semibold tabular-nums">91.2</span>
+                <div class="w-full max-w-[36px] rounded-t bg-primary" style="height: 92%"></div>
+                <span class="font-label text-label-md text-primary font-semibold">T11</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Top 5 bảng xếp hạng</h2>
+              <a href="../ranking/BangXepHang.html" class="font-label text-label-md text-primary hover:underline">Xem tất cả</a>
+            </div>
+            <ul class="divide-y divide-outline-variant">
+              <li class="py-sm flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="w-6 h-6 rounded-full bg-primary text-on-primary font-mono text-label-md flex items-center justify-center shrink-0">1</span>
+                  <div class="min-w-0">
+                    <p class="font-body text-body-md text-on-surface font-medium truncate">Nguyễn Minh An</p>
+                    <p class="font-body text-body-sm text-on-surface-variant truncate">Ban Tham mưu</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-primary font-semibold tabular-nums">97.5</span>
+              </li>
+              <li class="py-sm flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container font-mono text-label-md flex items-center justify-center shrink-0">2</span>
+                  <div class="min-w-0">
+                    <p class="font-body text-body-md text-on-surface font-medium truncate">Trần Hoàng Nam</p>
+                    <p class="font-body text-body-sm text-on-surface-variant truncate">Ban Chính trị</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface font-semibold tabular-nums">94.5</span>
+              </li>
+              <li class="py-sm flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant font-mono text-label-md flex items-center justify-center shrink-0">3</span>
+                  <div class="min-w-0">
+                    <p class="font-body text-body-md text-on-surface font-medium truncate">Tiểu đoàn 123</p>
+                    <p class="font-body text-body-sm text-on-surface-variant truncate">Cấp 3 · Đơn vị độc lập</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface font-semibold tabular-nums">92.0</span>
+              </li>
+              <li class="py-sm flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant font-mono text-label-md flex items-center justify-center shrink-0">4</span>
+                  <div class="min-w-0">
+                    <p class="font-body text-body-md text-on-surface font-medium truncate">Phạm Thị Lan</p>
+                    <p class="font-body text-body-sm text-on-surface-variant truncate">Ban Hậu cần - Kỹ thuật</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface font-semibold tabular-nums">91.8</span>
+              </li>
+              <li class="py-sm flex items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm min-w-0">
+                  <span class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant font-mono text-label-md flex items-center justify-center shrink-0">5</span>
+                  <div class="min-w-0">
+                    <p class="font-body text-body-md text-on-surface font-medium truncate">Lê Quốc Bình</p>
+                    <p class="font-body text-body-sm text-on-surface-variant truncate">Đại đội 10</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface font-semibold tabular-nums">90.5</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Bottom Grid: Recent Activity -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-12 bg-surface-container-lowest border border-outline-variant rounded-md p-xl flex flex-col gap-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Hoạt động chấm điểm gần đây</h2>
+              <a href="../history/LichSuChamDiem.html" class="font-label text-label-md text-primary hover:underline">Xem lịch sử</a>
+            </div>
+            <ul class="divide-y divide-outline-variant">
+              <li class="py-md flex items-start justify-between gap-md">
+                <div>
+                  <p class="font-body text-body-md text-on-surface"><span class="font-medium">Nguyễn Minh An</span> đã lưu kết quả chấm điểm <span class="font-medium">Đại đội 10</span></p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Điểm tổng kết: 90.0 · Đã cập nhật xếp loại &amp; bảng xếp hạng</p>
+                </div>
+                <span class="font-mono text-label-md text-outline shrink-0 tabular-nums">14:20</span>
+              </li>
+              <li class="py-md flex items-start justify-between gap-md">
+                <div>
+                  <p class="font-body text-body-md text-on-surface"><span class="font-medium">Trần Hoàng Nam</span> đã cập nhật điểm <span class="font-medium">Ban Tham mưu</span></p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Điểm tổng kết: 96.0 · Hoàn thành xuất sắc nhiệm vụ</p>
+                </div>
+                <span class="font-mono text-label-md text-outline shrink-0 tabular-nums">11:05</span>
+              </li>
+              <li class="py-md flex items-start justify-between gap-md">
+                <div>
+                  <p class="font-body text-body-md text-on-surface"><span class="font-medium">Nguyễn Minh An</span> đã cập nhật minh chứng <span class="font-medium">Lê Quốc Bình</span></p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Bổ sung điểm cộng sáng kiến cải tiến (90.5 điểm)</p>
+                </div>
+                <span class="font-mono text-label-md text-outline shrink-0 tabular-nums">09:42</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const roleSelect = document.getElementById('role-switcher');
+      const userNameEl = document.getElementById('header-user-name');
+      const userRoleEl = document.getElementById('header-user-role');
+
+      function applyRole(role) {
+        if (role === 'officer') {
+          userNameEl.textContent = 'Nguyễn Minh An';
+          userRoleEl.textContent = 'Người chấm';
+        } else {
+          userNameEl.textContent = 'Trần Hoàng Nam';
+          userRoleEl.textContent = 'Quản lý hệ thống';
+        }
+        try { localStorage.setItem('td_role', role); } catch (e) {}
+      }
+
+      try {
+        const saved = localStorage.getItem('td_role');
+        if (saved) { roleSelect.value = saved; applyRole(saved); }
+      } catch (e) {}
+
+      roleSelect.addEventListener('change', (e) => applyRole(e.target.value));
+
+      const notifBtn = document.getElementById('notif-btn');
+      const notifMenu = document.getElementById('notif-menu');
+      notifBtn.addEventListener('click', () => notifMenu.classList.toggle('hidden'));
+      document.addEventListener('click', (e) => {
+        if (!notifBtn.contains(e.target) && !notifMenu.contains(e.target)) {
+          notifMenu.classList.add('hidden');
+        }
+      });
+
+      const levelFilter = document.getElementById('filter-level');
+      const kpiCompletion = document.getElementById('kpi-completion');
+      const kpiCompletionBar = document.getElementById('kpi-completion-bar');
+      const kpiAvg = document.getElementById('kpi-avg');
+      const kpiSaved = document.getElementById('kpi-saved');
+
+      const levelStats = {
+        all: { comp: '87.5%', avg: '91.2', saved: '42' },
+        'Cá nhân': { comp: '91.6%', avg: '92.4', saved: '22' },
+        'Tổ / Nhóm': { comp: '83.3%', avg: '90.1', saved: '10' },
+        'Cấp trung đội': { comp: '83.3%', avg: '89.5', saved: '5' },
+        'Cấp đại đội / Đơn vị': { comp: '75.0%', avg: '91.0', saved: '3' },
+        'Cấp khối': { comp: '100%', avg: '94.0', saved: '2' }
+      };
+
+      levelFilter.addEventListener('change', () => {
+        const s = levelStats[levelFilter.value] || levelStats.all;
+        if (kpiCompletion) kpiCompletion.textContent = s.comp;
+        if (kpiCompletionBar) kpiCompletionBar.style.width = s.comp;
+        if (kpiAvg) kpiAvg.textContent = s.avg;
+        if (kpiSaved) kpiSaved.textContent = s.saved;
+      });
+    })();
+  </script>
+
+
+</body></html>
